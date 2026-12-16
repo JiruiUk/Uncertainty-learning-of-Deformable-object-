@@ -1,0 +1,29 @@
+{
+  "registered": 1797421440.6003113,
+  "protocol": "84aa2c39459e8759680d4d21ffc7ca67126c82efa07b30c0f5428d10fdfa46c5",
+  "backgrounds": 24,
+  "repeats": 8,
+  "arms": [
+    "0",
+    "AD",
+    "AM",
+    "AL",
+    "BD",
+    "BM",
+    "BL"
+  ],
+  "steps": [
+    6,
+    12
+  ],
+  "seed": 14310101,
+  "bootstrap": 14310111,
+  "draws": 10000,
+  "natural_n": 768,
+  "natural_pairs": 384,
+  "paths": [
+    "R",
+    "NA"
+  ],
+  "newton": 0
+}

@@ -1,0 +1,16 @@
+{
+  "materials": 1976,
+  "contacts": 57423,
+  "ridge": 0.03,
+  "max_difference": 0.0,
+  "old_operator_max": 0.0,
+  "max_uniform": 1.4210854715202004e-14,
+  "changed": 75,
+  "smoke": {
+    "changed": 24,
+    "steps": 24,
+    "old_new_choice_delta": 131.0,
+    "max_replay": 0.0,
+    "newton": 0
+  }
+}

@@ -1,0 +1,72 @@
+study,contrast,metric,mean,low95,high95,source,field
+archive_ranking,"Matched FEM, IG minus random",AP,0.09019684637704939,0.026558532824987862,0.15207023306680795,archive_ranking.json,matched.steps.12.target_ig-random.ap
+archive_ranking,"Zero-gravity Newton, IG minus random",AP,-0.01999156637866717,-0.08326968746185466,0.03965967788160376,archive_ranking.json,zero_g.steps.12.target_ig-random.ap
+archive_ranking,"Gravity Newton, IG minus random",AP,0.056349862788853455,-0.005680864791325973,0.12312084608578144,archive_ranking.json,gravity.steps.12.target_ig-random.ap
+feedback,Own minus historical path,AUC,0.015557851239669462,-0.01985640495867777,0.04997985537190084,feedback.json,primary
+depth_control,"Own minus mixed random, press 6",AUC,0.07363636363636361,0.028510847107438043,0.12031095041322311,depth_control.json,full.6.paired.AC.auc
+depth_control,"Random 5 mm minus mixed random, press 6",AUC,0.03667355371900827,0.0014452479338843648,0.07258367768595038,depth_control.json,full.6.paired.DC.auc
+depth_control,"Own minus random 5 mm, press 6",AUC,0.036962809917355344,-0.0014674586776859285,0.07657076446280985,depth_control.json,full.6.paired.AD.auc
+depth_control,"Historical path minus random 5 mm, press 6",AUC,0.024979338842975207,-0.015227789256198374,0.0657231404958677,depth_control.json,primary
+depth_control,Own minus random 5 mm,AUC,0.01074380165289257,-0.023018595041322372,0.04615754132231396,depth_control.json,full.12.paired.AD.auc
+depth_control,Own minus random 5 mm,AP,-0.013651663847944695,-0.03929744297668366,0.011461603608234523,depth_control.json,full.12.paired.AD.ap
+local_signal,"Historical path minus random 5 mm, raw",log E RMSE,-0.04310763979742981,-0.07126922050740117,-0.014698647183807548,local_signal.json,12.all.bd.real.raw
+local_signal,"Historical path minus random 5 mm, background offset removed",log E RMSE,-0.00324226282981394,-0.030574843400804883,0.024436629932950694,local_signal.json,12.all.bd.real.centered
+local_signal,Centred difference minus the same comparison at matched negative sites,log E RMSE,-0.0013576164296599746,-0.02997895884145482,0.027283795618972102,local_signal.json,12.all.comparison.extra
+matched_feedback,"Matched observations, own minus swapped",AP,0.03643588204293611,0.021780550708495015,0.05133025389534902,matched_feedback.json,primary
+matched_feedback,"Matched observations, own minus random 5 mm",AP,0.05974194174834121,0.04338806593243555,0.07620216623702705,matched_feedback.json,summary.12.ap_differences.AD
+residual_feedback,"Own minus swapped, transferred amplitude 0",AP,0.03643588204293611,0.021780550708495015,0.05133025389534902,residual_feedback.json,levels.0.steps.12.gain
+residual_feedback,"Own minus swapped, transferred amplitude 0.25",AP,0.040520566063398364,0.027125492289939022,0.05435165895193695,residual_feedback.json,levels.25.steps.12.gain
+residual_feedback,"Own minus swapped, transferred amplitude 0.50",AP,0.04290425212823632,0.029210271814909847,0.0565167208299267,residual_feedback.json,levels.50.steps.12.gain
+residual_feedback,"Own minus swapped, transferred amplitude 0.75",AP,0.023140746458253505,0.009150046015892728,0.037207670285963966,residual_feedback.json,levels.75.steps.12.gain
+residual_feedback,"Own minus swapped, transferred amplitude 1",AP,0.041791907608155564,0.028364623007834794,0.056214436225611925,residual_feedback.json,levels.100.steps.12.gain
+residual_feedback,"Change in feedback gain, transferred amplitude 1 minus 0",AP,0.005356025565219454,-0.012174746056159268,0.023596511886868128,residual_feedback.json,primary
+direct_feedback,"Direct Newton, own minus swapped",AP,0.008648656343806398,-0.004634692439640236,0.02227650058833592,direct_feedback.json,steps.12.NN.gain
+direct_feedback,"Change in feedback gain, direct Newton minus matched",AP,-0.027787225699129704,-0.04785863803694169,-0.007738239184288219,direct_feedback.json,primary
+direction,Change in feedback gain after local two-direction replacement,AP,0.018962702019719228,0.010821887045520867,0.026928244864806924,direction.json,primary
+bias_sign,Change in feedback gain after historical bias subtraction,AP,0.00576863440533004,-0.001484048490305947,0.013023518037200943,bias_sign.json,primary
+bias_sign,"Independent vs common sign changes, Newton minus matched",AP,0.0021854886694303386,-0.004122608242485679,0.008492940076556025,bias_sign.json,steps.12.random.DID.nested
+path_sign,"Sign effect on feedback gain, Newton vs matched paths",AP,-0.0012181108679214009,-0.016010385288728318,0.01379601674900476,path_sign.json,primary
+signal_axis_geometry,Raw residual projection,coefficient,-0.3067813937546011,-0.371189417586404,-0.2381316539535737,signal_axis_geometry.json,rows.raw.mean
+signal_axis_geometry,Fraction opposing the predicted inclusion signal,fraction,0.7474600870827286,0.7147058823529412,0.7784256559766763,signal_axis_geometry.json,rows.raw.frac
+signal_axis,Projection after historical bias subtraction,coefficient,-0.04890492811596618,-0.10116234591438092,0.008802730528116698,signal_axis.json,beta
+signal_axis,"Change in feedback gain, reverse signal axis",AP,0.004503679899772967,-0.001185827225588664,0.01009049989490565,signal_axis.json,steps.12.contrasts.mean.signal
+signal_axis,Signal axis effect minus sham axis effect,AP,0.005546244787936342,0.000837327412521215,0.010214186478957749,signal_axis.json,steps.12.contrasts.mean.specific
+signal_axis,"Change in feedback gain, reverse orthogonal complement",AP,0.020216254516308093,0.0117195645610191,0.028459185373637924,signal_axis.json,steps.12.contrasts.mean.perp
+signal_split,"Feedback gain, reverse first location direction vs matched controls",AP,0.002851963411667998,-0.0007006120784121642,0.006561671885029359,signal_split.json,primary
+signal_split,"Change in feedback gain, reverse between-contact amplitudes",AP,0.011015227444870703,0.003739254769507182,0.01824902938052142,signal_split.json,steps.12.support.mean.ap.difference.A
+signal_split,"Change in feedback gain, reverse remaining coordinates",AP,0.008370215907183502,0.002172759607353832,0.014826768026794609,signal_split.json,steps.12.support.mean.ap.difference.C
+blind_feedback,"K, own minus swapped",AP,0.017897565762320596,0.0009174679282547392,0.03531300007244695,blind_feedback.json,steps.12.contrasts.new_gain.ap
+blind_feedback,Change in feedback gain with K,AP,0.005277731146741206,-0.015359357730155095,0.025720384019027435,blind_feedback.json,steps.12.contrasts.delta.ap
+blind_feedback,"K, own minus random 5 mm",AP,0.030138980680114252,0.010447759291090682,0.05043911110622262,blind_feedback.json,steps.12.contrasts.new_random.ap
+conditional_ig,"Change in feedback gain, conditional minus marginal scoring",AP,0.010153011229769075,-0.004770756418579844,0.024784482900701732,conditional_ig.json,steps.12.contrasts.delta_G.ap
+conditional_ig,"Own path, conditional minus marginal scoring",AP,0.007719924426583312,-0.002680550601148349,0.01800104891460615,conditional_ig.json,steps.12.contrasts.delta_A.ap
+conditional_ig,Original IG minus random,AP,0.01690046931404474,0.0027314057187693332,0.030822407804478626,conditional_ig.json,steps.12.contrasts.random_0.ap
+conditional_ig,Conditional IG minus random,AP,0.0129109614400304,-0.0016382000176434813,0.026911671073174583,conditional_ig.json,steps.12.contrasts.random_2.ap
+twin_axis,Position information retained by the basis,fraction,0.9489780618973813,0.9412316150092006,0.9562401475417364,twin_axis.json,signals.AB.retention
+twin_axis,Position information retained by the ordinary least squares readout,fraction,0.914230270083876,0.9071401512086984,0.9208852628570195,twin_axis.json,signals.AB.ols_rate
+twin_axis,Position information retained along positive H direction,fraction,0.23133167032341465,0.15474478691480173,0.3132507974912103,twin_axis.json,signals.AB.etapos
+h_replay,"Fixed original IG path, updated minus original H",AP,0.12244176515037021,0.10805196670281149,0.13734970324301068,h_replay.json,steps.12.arms.S0A.ap.change
+h_replay,"Updated inference on original paths, own minus swapped",AP,0.04212472141314553,0.030290141243671295,0.05408015965166523,h_replay.json,steps.12.contrasts.S0B.new
+h_replay,"Updated inference on original paths, own minus random",AP,0.07587089905262848,0.05987099260726022,0.09199542580130837,h_replay.json,steps.12.contrasts.R.new
+h_loop,Updated minus original system,AP,0.11996753735884674,0.10027622954567963,0.13986132058104986,../blind_test.json,steps.12.contrasts.delta_A.ap
+h_loop,Change in feedback gain,AP,0.04485160109686691,0.024126042003317343,0.06563387811952516,../blind_test.json,steps.12.contrasts.delta_G.ap
+h_loop,"Updated system, own minus swapped",AP,0.043870308915831886,0.029058076287301563,0.05894222341717281,../blind_test.json,steps.12.contrasts.G_new.ap
+h_loop,"Updated system, own minus random",AP,0.07340457487437983,0.0562230466724714,0.09077058487173155,../blind_test.json,steps.12.contrasts.A_new_random.ap
+h_loop,Updated inference on original path,AP,0.1186918023031367,0.10361734756501564,0.1341091440031281,../blind_test.json,steps.12.contrasts.A_inference_old_paths.ap
+h_loop,Updated planning with updated inference fixed,AP,0.0012757350557100404,-0.015373438404399831,0.017682210271007418,../blind_test.json,steps.12.contrasts.A_path_new_inference.ap
+h_path_diagnosis,"Immediate, updated minus original, forks at 1, 6 and 12",AP,0.00742326670778145,0.0012145021828681405,0.013739885392114527,h_path_diagnosis.json,Newton/pool/N-O/ap
+h_path_diagnosis,"Updated minus original paths, inclusion variance",log E squared,-0.04442510497369533,-0.057512986225974574,-0.032051699358718204,h_path_diagnosis.json,paths/12/NNA-NOA/fg_U
+h_path_diagnosis,"Updated minus original paths, inclusion error",log E RMSE,0.03459844638061291,0.013678122605509872,0.055716853412584005,h_path_diagnosis.json,paths/12/NNA-NOA/fg_rmse
+h_path_diagnosis,"Updated minus original paths, squared inclusion bias",log E squared,0.10746388962846322,0.04723731828042632,0.16949695038352974,h_path_diagnosis.json,paths/12/NNA-NOA/fg_bias2
+contact_retention,"Immediate, updated minus original, forks at 1 and 6",AP,0.007727785835471373,0.0001814723387508776,0.01546671165055153,contact_retention.json,main/pool/N-O/ap/now
+contact_retention,"Final, common random continuation",AP,0.0076059238952346005,0.0023004652708639634,0.013030107380459018,contact_retention.json,main/pool/N-O/ap/end
+contact_retention,Final minus immediate,AP,-0.00012186194023677402,-0.008031134657661953,0.007785924833067096,contact_retention.json,main/pool/N-O/ap/change
+contact_retention,"Final, original random suffix held fixed",AP,0.007473465790429758,0.0021014967491118424,0.01318578512135435,contact_retention.json,locked/pool/N-O/ap/end
+feedback_catchup,"Original fork, IG continuation minus random",AP,0.03155886705471681,0.021760863903733392,0.041643878540046086,feedback_catchup.json,common/pool/N-O/gain_right
+feedback_catchup,"Updated fork, IG continuation minus random",AP,0.03166624410325072,0.02027780293564442,0.043199695677996836,feedback_catchup.json,common/pool/N-O/gain_left
+feedback_catchup,Extra improvement in original fork,AP,-0.00010737704853390363,-0.00833939206241847,0.008128137232088325,feedback_catchup.json,common/pool/N-O/catchup
+feedback_catchup,"Catch-up probability difference, fork at 1",fraction,-0.023809523809523808,-0.08850281200893226,0.04196049277824975,feedback_catchup.json,common/1/lagging/match_change
+feedback_catchup,"Catch-up probability difference, fork at 6",fraction,0.08851674641148326,0.03294043186895011,0.14428538586687406,feedback_catchup.json,common/6/lagging/match_change
+feedback_timing,Three-press catch-up probability difference,fraction,0.10849559536010925,0.07414524164189604,0.1419834945257505,feedback_timing.json,ap/3step/pool/match_diff
+feedback_timing,Brier improvement per within-time SD of entropy,Brier,6.969432945528318e-05,-0.0001401221445155084,0.0002782945474379097,feedback_timing.json,H/3step/pool/beta
+feedback_timing,Brier improvement from entropy allocation vs equal-rate control,Brier,1.2403543246912896e-05,-6.976859261938582e-05,9.268631264016275e-05,feedback_timing.json,H/3step/pool/value

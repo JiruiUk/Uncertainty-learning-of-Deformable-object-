@@ -1,0 +1,13 @@
+{
+  "n": 768,
+  "pairs": 384,
+  "twin_runs": 1344,
+  "natural_runs": 3072,
+  "updates": 52992,
+  "archived_checks": 6144,
+  "max_gap": 0.0,
+  "newton": 0,
+  "elapsed": 710.5031998157501,
+  "gpu_pair_seconds": 2805.079214811325,
+  "worker_count": 7
+}

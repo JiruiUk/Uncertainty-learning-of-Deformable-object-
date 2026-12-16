@@ -1,0 +1,102 @@
+{
+  "time": 1797231953.8081737,
+  "missorted": 689,
+  "positive": 689,
+  "reason": "Only the three field errors used the positive selector before the material-ID permutation.",
+  "fix": "Use the material ID attached to each pair panel. Keep all source seals. No inference changes.",
+  "keys": [
+    "rmse",
+    "background",
+    "contrast"
+  ],
+  "steps": {
+    "6": {
+      "direct_max": 1.3322676295501878e-15,
+      "unchanged": [
+        "ap",
+        "iou",
+        "found",
+        "hit",
+        "block",
+        "U",
+        "width"
+      ],
+      "anchor_max": {
+        "base_ap": 0.0,
+        "both_ap": 0.0,
+        "m31_ap": 0.0,
+        "base_iou": 0.0,
+        "both_iou": 0.0,
+        "m31_iou": 0.0,
+        "base_found": 0.0,
+        "both_found": 0.0,
+        "m31_found": 0.0,
+        "base_rmse": 0.0,
+        "both_rmse": 0.0,
+        "m31_rmse": 0.0,
+        "base_contrast": 0.0,
+        "both_contrast": 0.0,
+        "m31_contrast": 0.0,
+        "base_background": 0.0,
+        "both_background": 0.0,
+        "m31_background": 0.0,
+        "base_hit": 0.0,
+        "both_hit": 0.0,
+        "m31_hit": 0.0,
+        "base_block": 0.0,
+        "both_block": 0.0,
+        "m31_block": 0.0,
+        "base_U": 0.0,
+        "both_U": 0.0,
+        "m31_U": 0.0,
+        "base_width": 0.0,
+        "both_width": 0.0,
+        "m31_width": 0.0
+      }
+    },
+    "12": {
+      "direct_max": 1.3322676295501878e-15,
+      "unchanged": [
+        "ap",
+        "iou",
+        "found",
+        "hit",
+        "block",
+        "U",
+        "width"
+      ],
+      "anchor_max": {
+        "base_ap": 0.0,
+        "both_ap": 0.0,
+        "m31_ap": 0.0,
+        "base_iou": 0.0,
+        "both_iou": 0.0,
+        "m31_iou": 0.0,
+        "base_found": 0.0,
+        "both_found": 0.0,
+        "m31_found": 0.0,
+        "base_rmse": 0.0,
+        "both_rmse": 0.0,
+        "m31_rmse": 0.0,
+        "base_contrast": 0.0,
+        "both_contrast": 0.0,
+        "m31_contrast": 0.0,
+        "base_background": 0.0,
+        "both_background": 0.0,
+        "m31_background": 0.0,
+        "base_hit": 0.0,
+        "both_hit": 0.0,
+        "m31_hit": 0.0,
+        "base_block": 0.0,
+        "both_block": 0.0,
+        "m31_block": 0.0,
+        "base_U": 0.0,
+        "both_U": 0.0,
+        "m31_U": 0.0,
+        "base_width": 0.0,
+        "both_width": 0.0,
+        "m31_width": 0.0
+      }
+    }
+  }
+}

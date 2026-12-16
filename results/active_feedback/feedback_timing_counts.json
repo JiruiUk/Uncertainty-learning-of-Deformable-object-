@@ -1,0 +1,66 @@
+{
+  "H/12/1/gain_alarm": {
+    "original": 1152,
+    "conditional": 222
+  },
+  "H/12/1/gain_quiet": {
+    "original": 1152,
+    "conditional": 930
+  },
+  "H/12/3/gain_alarm": {
+    "original": 1152,
+    "conditional": 238
+  },
+  "H/12/3/gain_quiet": {
+    "original": 1152,
+    "conditional": 914
+  },
+  "H/12/6/gain_alarm": {
+    "original": 1152,
+    "conditional": 230
+  },
+  "H/12/6/gain_quiet": {
+    "original": 1152,
+    "conditional": 922
+  },
+  "H/12/9/gain_alarm": {
+    "original": 1152,
+    "conditional": 323
+  },
+  "H/12/9/gain_quiet": {
+    "original": 1152,
+    "conditional": 829
+  },
+  "space/12/1/gain_alarm": {
+    "original": 1152,
+    "conditional": 319
+  },
+  "space/12/1/gain_quiet": {
+    "original": 1152,
+    "conditional": 833
+  },
+  "space/12/3/gain_alarm": {
+    "original": 1152,
+    "conditional": 346
+  },
+  "space/12/3/gain_quiet": {
+    "original": 1152,
+    "conditional": 806
+  },
+  "space/12/6/gain_alarm": {
+    "original": 1152,
+    "conditional": 354
+  },
+  "space/12/6/gain_quiet": {
+    "original": 1152,
+    "conditional": 798
+  },
+  "space/12/9/gain_alarm": {
+    "original": 1152,
+    "conditional": 338
+  },
+  "space/12/9/gain_quiet": {
+    "original": 1152,
+    "conditional": 814
+  }
+}
