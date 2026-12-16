@@ -127,4 +127,3 @@ def load_model(version="delta_h", actions=DEEP):
             rows = slice(j * 16, j * 16 + 16)
             C[rows, rows] += block
     return ObservationModel(version, a, intercept, H, (C + C.T) / 2)
-

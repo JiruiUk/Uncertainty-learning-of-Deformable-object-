@@ -45,4 +45,3 @@ The interaction for centre bias relief was +0.387 [−0.047, +0.930] percentage 
 Run `python -m deformation.verify`. It recalculates both primary NN–NP differences directly from [per-object scores](../results/covariance_random.npz). Each bootstrap replicate retains complete pairs and takes the absolute value of each arm's aggregate bias before differencing.
 
 [All effects](../results/covariance_test.json) · [Metrics by press](../results/covariance_metrics.csv) · [Reliability bins](../results/reliability.csv) · [Independent checks](../results/covariance_audit.json) · [Fit implementation](../research/hcov_fit.py)
-

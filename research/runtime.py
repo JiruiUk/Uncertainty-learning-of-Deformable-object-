@@ -17,7 +17,8 @@ from . import cigi, hloop_route, smc
 
 ROOT = Path(__file__).resolve().parents[1]
 SEED_0423 = hloop_route.SEED + 100000 + 20 * 423
-VERSIONS = ("gravity", "k", "delta_h")
+FIXED_PATH = ("oo", "on", "no", "nn")
+VERSIONS = ("gravity", "k", "delta_h") + FIXED_PATH
 
 
 def load_components(version="delta_h", covariance=None, weights=ROOT / "weights"):
@@ -25,6 +26,12 @@ def load_components(version="delta_h", covariance=None, weights=ROOT / "weights"
     if version not in VERSIONS:
         raise ValueError(f"Choose a version from {VERSIONS}.")
     weights = Path(weights)
+    if version in FIXED_PATH:
+        if covariance is not None:
+            raise ValueError("A crossed configuration already specifies the covariance.")
+        with np.load(weights / "hcov.npz", allow_pickle=False) as fitted:
+            covariance = fitted[version[1].upper()]
+        version = "delta_h" if version[0] == "n" else "k"
     with np.load(weights / "gravity.npz", allow_pickle=False) as z:
         world = SimpleNamespace(**{k: z[k] for k in ("mu", "H", "F", "D", "R")})
         prior = SimpleNamespace(jp=z["jp"], hp=z["hp"])
@@ -107,6 +114,8 @@ def main():
     parser.add_argument("--suggest", action="store_true", help="Also score the next unused actions, without following those proposals.")
     parser.add_argument("--threads", type=int, default=2)
     args = parser.parse_args()
+    if args.suggest and args.version in FIXED_PATH:
+        parser.error("The covariance crossover is a fixed-path study. Omit --suggest.")
     torch.set_num_threads(args.threads)
     model = make_filter(args.version)
     with np.load(ROOT / "examples" / "object_0423.npz", allow_pickle=False) as log:

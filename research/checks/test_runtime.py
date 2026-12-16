@@ -79,6 +79,22 @@ class Replay(unittest.TestCase):
         with self.assertRaises(RuntimeError):
             f.choose()
 
+    def test_named_configurations(self):
+        from deformation import load_model
+        from research.blind_contact import indices
+
+        ids = self.ids[:2]
+        ix = indices(ids)
+        for version in ("oo", "on", "no", "nn"):
+            with self.subTest(version=version):
+                f = make_filter(version)
+                expected = load_model(version, ids)
+                np.testing.assert_allclose(f.world.H[ids], expected.H)
+                np.testing.assert_allclose(f.covariance[np.ix_(ix, ix)], expected.covariance)
+                self.assertTrue(np.isfinite(f.update(ids[0], self.obs[0])).all())
+        with self.assertRaises(ValueError):
+            make_filter("nn", covariance=np.eye(16))
+
     def test_crossed_covariance(self):
         with np.load(ROOT / "weights" / "hcov.npz", allow_pickle=False) as archive:
             f = make_filter("delta_h", covariance=archive["N"])
@@ -88,4 +104,3 @@ class Replay(unittest.TestCase):
     def test_lut(self):
         f = make_filter()
         torch.testing.assert_close(smc.entropy_table(), f.state.engine.lut)
-
