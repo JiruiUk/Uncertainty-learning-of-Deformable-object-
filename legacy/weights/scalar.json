@@ -1,0 +1,25 @@
+{
+  "models": [
+    {
+      "key": "m016",
+      "representation": "cell",
+      "length": 0.01,
+      "newton_sd": 0.1,
+      "weight": 0.6608978283819334
+    },
+    {
+      "key": "m112",
+      "representation": "smooth",
+      "length": 0.01,
+      "newton_sd": 0.1,
+      "weight": 0.3390850390905646
+    }
+  ],
+  "retained_mass": 0.999982867472498,
+  "history": {
+    "mean": -0.0010559652312462325,
+    "mean_variance": 0.003396691384925701,
+    "variance": 0.003025158674758775,
+    "phi": 0.9
+  }
+}
