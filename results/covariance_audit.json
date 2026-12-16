@@ -1,0 +1,8 @@
+{
+  "archive_checks": 220,
+  "max_error": 0.0,
+  "interval_checks": 40,
+  "max_interval_error": 6.106226635438361e-16,
+  "bootstrap_pairs": 384,
+  "draws": 10000
+}

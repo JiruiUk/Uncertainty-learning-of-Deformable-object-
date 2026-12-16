@@ -1,0 +1,580 @@
+{
+  "format": 1,
+  "files": {
+    "prior.json": {
+      "bytes": 227,
+      "sha256": "0d78241c04dc94b2cb5a90eea73e575f42deed744a5e0c2f3c1d4a1d9ef1a90f",
+      "sources": [
+        "tmp/gel-direct-20261213-v1/packed/prior.json"
+      ],
+      "recipe": "Original JSON, normalized to LF."
+    },
+    "actions.json": {
+      "bytes": 144264,
+      "sha256": "fd9708205d700b88f6bba7e535607ec3c4c8d3719f4054b954ca74bc49212fee",
+      "sources": [
+        "output/isaaclab_jelly/orthogonal-mpm-gp-20261206-v1/actions.json"
+      ],
+      "recipe": "Original JSON, normalized to LF."
+    },
+    "k.npz": {
+      "bytes": 11036656,
+      "sha256": "533e19e45194cbd1ed63f90b97cca46b9968d6edff95418a7eefda068aff5419",
+      "sources": [
+        "output/isaaclab_jelly/newton-direct-full-20261207-v1/dense_newton/gravity_bonded_v1/blind_feedback_v1/frozen.npz"
+      ],
+      "recipe": "Original archive",
+      "arrays": {
+        "K": {
+          "shape": [
+            1200,
+            1200
+          ],
+          "dtype": "float64"
+        },
+        "weight": {
+          "shape": [],
+          "dtype": "float64"
+        },
+        "counts": {
+          "shape": [
+            75
+          ],
+          "dtype": "int64"
+        }
+      }
+    },
+    "delta_h.npz": {
+      "bytes": 6894231,
+      "sha256": "4af7892a5e4ad15edbac19f22d58fde5d774cd7d57c0f6be9c7859e2571be7c4",
+      "sources": [
+        "output/isaaclab_jelly/newton-direct-full-20261207-v1/dense_newton/gravity_bonded_v1/h_loop_v1/retrained.npz"
+      ],
+      "recipe": "Original archive",
+      "arrays": {
+        "H": {
+          "shape": [
+            150,
+            16,
+            216
+          ],
+          "dtype": "float64"
+        },
+        "control": {
+          "shape": [
+            150,
+            12,
+            216
+          ],
+          "dtype": "float32"
+        },
+        "planning": {
+          "shape": [
+            150,
+            12,
+            216
+          ],
+          "dtype": "float32"
+        }
+      }
+    },
+    "hcov.npz": {
+      "bytes": 22120483,
+      "sha256": "4bab937ba606b3f94ce3b6e89b4f1393ad23795ed13139c661981ddb7f8f4b52",
+      "sources": [
+        "output/isaaclab_jelly/newton-direct-full-20261207-v1/dense_newton/gravity_bonded_v1/h_covariance_v1/cov.npz"
+      ],
+      "recipe": "Original archive",
+      "arrays": {
+        "O": {
+          "shape": [
+            1200,
+            1200
+          ],
+          "dtype": "float64"
+        },
+        "N": {
+          "shape": [
+            1200,
+            1200
+          ],
+          "dtype": "float64"
+        }
+      }
+    },
+    "gravity.npz": {
+      "bytes": 36649959,
+      "sha256": "4a8b328c57954f32b079ef839579976a7c87940f1d8577422af930d8e1a0ec8f",
+      "sources": [
+        "tmp/gel-direct-20261213-v1/packed/model.npz"
+      ],
+      "recipe": "Exact subset of model and sensor operators. Excludes object observations, trial paths and diagnostics.",
+      "arrays": {
+        "H": {
+          "shape": [
+            150,
+            16,
+            216
+          ],
+          "dtype": "float64"
+        },
+        "mu": {
+          "shape": [
+            150,
+            16
+          ],
+          "dtype": "float64"
+        },
+        "F": {
+          "shape": [
+            150,
+            16,
+            18
+          ],
+          "dtype": "float64"
+        },
+        "D": {
+          "shape": [
+            16,
+            16
+          ],
+          "dtype": "float64"
+        },
+        "R": {
+          "shape": [
+            150,
+            16,
+            16
+          ],
+          "dtype": "float64"
+        },
+        "planning": {
+          "shape": [
+            150,
+            12,
+            216
+          ],
+          "dtype": "float32"
+        },
+        "root": {
+          "shape": [
+            216,
+            216
+          ],
+          "dtype": "float32"
+        },
+        "precision": {
+          "shape": [
+            3,
+            216,
+            216
+          ],
+          "dtype": "float64"
+        },
+        "eye": {
+          "shape": [
+            12,
+            12
+          ],
+          "dtype": "float32"
+        },
+        "lut": {
+          "shape": [
+            401,
+            401
+          ],
+          "dtype": "float32"
+        },
+        "hp": {
+          "shape": [
+            1025
+          ],
+          "dtype": "float64"
+        },
+        "jp": {
+          "shape": [
+            3
+          ],
+          "dtype": "float64"
+        },
+        "logdet": {
+          "shape": [
+            3
+          ],
+          "dtype": "float64"
+        },
+        "points": {
+          "shape": [
+            720,
+            3
+          ],
+          "dtype": "float64"
+        },
+        "basis_{0..149}": {
+          "shape": [
+            "variable",
+            16
+          ],
+          "dtype": "float64"
+        },
+        "index_{0..149}": {
+          "shape": [
+            "variable"
+          ],
+          "dtype": "int64"
+        }
+      }
+    },
+    "direct.npz": {
+      "bytes": 5649062,
+      "sha256": "67a60eb40ed8c8071612e282ed2803b0ee4fc29de5c91e680887ce49d6cda17f",
+      "sources": [
+        "output/isaaclab_jelly/newton-direct-full-20261207-v1/dense_newton/frozen.npz",
+        "tmp/gel-direct-20261213-v1/packed/model.npz"
+      ],
+      "recipe": "Frozen design, mean and covariance. Zero shared factor. Nominal full-visibility sensor R and 12-direction planner from design and cov.",
+      "arrays": {
+        "H": {
+          "shape": [
+            150,
+            16,
+            216
+          ],
+          "dtype": "float64"
+        },
+        "mu": {
+          "shape": [
+            150,
+            16
+          ],
+          "dtype": "float64"
+        },
+        "F": {
+          "shape": [
+            150,
+            16,
+            18
+          ],
+          "dtype": "float64"
+        },
+        "D": {
+          "shape": [
+            16,
+            16
+          ],
+          "dtype": "float64"
+        },
+        "R": {
+          "shape": [
+            150,
+            16,
+            16
+          ],
+          "dtype": "float64"
+        },
+        "planning": {
+          "shape": [
+            150,
+            12,
+            216
+          ],
+          "dtype": "float32"
+        }
+      }
+    },
+    "bias.npz": {
+      "bytes": 5981924,
+      "sha256": "a909d53ac8ee3a892e1986b39f386ecf46164d9b3add0b9f6afaf82f7009a4b4",
+      "sources": [
+        "output/isaaclab_jelly/newton-direct-full-20261207-v1/dense_newton/frozen.npz",
+        "output/isaaclab_jelly/newton-direct-full-20261207-v1/dense_newton/joint_covariance_v1/model.npz",
+        "output/isaaclab_jelly/newton-direct-full-20261207-v1/dense_newton/stiffness_bias_v1/model.npz",
+        "tmp/gel-direct-20261213-v1/packed/model.npz"
+      ],
+      "recipe": "Add shift and slope / 216 to the frozen mean and design. Concatenate shared and extra. Use independent covariance and the direct planner.",
+      "arrays": {
+        "H": {
+          "shape": [
+            150,
+            16,
+            216
+          ],
+          "dtype": "float64"
+        },
+        "mu": {
+          "shape": [
+            150,
+            16
+          ],
+          "dtype": "float64"
+        },
+        "F": {
+          "shape": [
+            150,
+            16,
+            18
+          ],
+          "dtype": "float64"
+        },
+        "D": {
+          "shape": [
+            16,
+            16
+          ],
+          "dtype": "float64"
+        },
+        "R": {
+          "shape": [
+            150,
+            16,
+            16
+          ],
+          "dtype": "float64"
+        },
+        "planning": {
+          "shape": [
+            150,
+            12,
+            216
+          ],
+          "dtype": "float32"
+        }
+      }
+    },
+    "bias_components.npz": {
+      "bytes": 383908,
+      "sha256": "d5c39f4d481907440caf0d63b4af7950eadb839c4505d21e4dc9edb8264e3343",
+      "sources": [
+        "output/isaaclab_jelly/newton-direct-full-20261207-v1/dense_newton/joint_covariance_v1/model.npz",
+        "output/isaaclab_jelly/newton-direct-full-20261207-v1/dense_newton/stiffness_bias_v1/model.npz"
+      ],
+      "recipe": "Original shared covariance and global stiffness correction parameters, combined by key.",
+      "arrays": {
+        "shared": {
+          "shape": [
+            150,
+            16,
+            10
+          ],
+          "dtype": "float64"
+        },
+        "independent": {
+          "shape": [
+            16,
+            16
+          ],
+          "dtype": "float64"
+        },
+        "material_modes": {
+          "shape": [
+            216,
+            10
+          ],
+          "dtype": "float64"
+        },
+        "latent_cov": {
+          "shape": [
+            10,
+            10
+          ],
+          "dtype": "float64"
+        },
+        "beta": {
+          "shape": [
+            4
+          ],
+          "dtype": "float64"
+        },
+        "cov_beta": {
+          "shape": [
+            4,
+            4
+          ],
+          "dtype": "float64"
+        },
+        "extra": {
+          "shape": [
+            150,
+            16,
+            8
+          ],
+          "dtype": "float64"
+        },
+        "shift": {
+          "shape": [
+            150,
+            16
+          ],
+          "dtype": "float64"
+        },
+        "slope": {
+          "shape": [
+            150,
+            16
+          ],
+          "dtype": "float64"
+        },
+        "prior_mean": {
+          "shape": [],
+          "dtype": "float64"
+        },
+        "prior_sd": {
+          "shape": [],
+          "dtype": "float64"
+        }
+      }
+    },
+    "gravity_components.npz": {
+      "bytes": 383998,
+      "sha256": "f50c5450b9f0a00114178d1682b28e6cd97b5f7760003798641619b7a3b39de8",
+      "sources": [
+        "output/isaaclab_jelly/newton-direct-full-20261207-v1/dense_newton/gravity_bonded_v1/joint_covariance_v1/model.npz",
+        "output/isaaclab_jelly/newton-direct-full-20261207-v1/dense_newton/gravity_bonded_v1/stiffness_bias_v1/model.npz"
+      ],
+      "recipe": "Original shared covariance and global stiffness correction parameters, combined by key.",
+      "arrays": {
+        "shared": {
+          "shape": [
+            150,
+            16,
+            10
+          ],
+          "dtype": "float64"
+        },
+        "independent": {
+          "shape": [
+            16,
+            16
+          ],
+          "dtype": "float64"
+        },
+        "material_modes": {
+          "shape": [
+            216,
+            10
+          ],
+          "dtype": "float64"
+        },
+        "latent_cov": {
+          "shape": [
+            10,
+            10
+          ],
+          "dtype": "float64"
+        },
+        "beta": {
+          "shape": [
+            4
+          ],
+          "dtype": "float64"
+        },
+        "cov_beta": {
+          "shape": [
+            4,
+            4
+          ],
+          "dtype": "float64"
+        },
+        "extra": {
+          "shape": [
+            150,
+            16,
+            8
+          ],
+          "dtype": "float64"
+        },
+        "shift": {
+          "shape": [
+            150,
+            16
+          ],
+          "dtype": "float64"
+        },
+        "slope": {
+          "shape": [
+            150,
+            16
+          ],
+          "dtype": "float64"
+        },
+        "prior_mean": {
+          "shape": [],
+          "dtype": "float64"
+        },
+        "prior_sd": {
+          "shape": [],
+          "dtype": "float64"
+        }
+      }
+    },
+    "ideal.npz": {
+      "bytes": 28422951,
+      "sha256": "aa97204e9aaeb50468e83a3d2681b601d7b3bae8fd68b086a87a4324bbfa5062",
+      "sources": [
+        "output/isaaclab_jelly/orthogonal-mpm-gp-20261206-v1/actions.json",
+        "docs/newton_training_full/obs_information_forward.py",
+        "docs/newton_training_full/obs_active.py",
+        "output/isaaclab_jelly/target-validation-20261203-v1/public/exterior.npz",
+        "output/isaaclab_jelly/target-validation-20261203-v1/public/config_full_7.json",
+        "experiments/structure_uncertainty/elastic.py",
+        "experiments/isaaclab_jelly/property_field.py",
+        "experiments/isaaclab_jelly/event_data.py",
+        "experiments/uncertainty_sequences/physical_data.py"
+      ],
+      "recipe": "Rebuilt from the registered linear FEM and two-camera surface operator. Gram matrices are upper triangles in np.triu_indices(216) order. Includes top-12 planning projections.",
+      "arrays": {
+        "gram": {
+          "shape": [
+            150,
+            23436
+          ],
+          "dtype": "float64"
+        },
+        "planning": {
+          "shape": [
+            150,
+            12,
+            216
+          ],
+          "dtype": "float32"
+        }
+      }
+    },
+    "thresholds.json": {
+      "bytes": 6935,
+      "sha256": "b37a658164d78ef92a0fd8b400b671457e863fcd0f35f05aa23d779e18891744",
+      "sources": [
+        "output/isaaclab_jelly/newton-direct-full-20261207-v1/observation_information/active_contact/thresholds.json",
+        "output/isaaclab_jelly/newton-direct-full-20261207-v1/dense_newton/thresholds.json",
+        "output/isaaclab_jelly/newton-direct-full-20261207-v1/dense_newton/stiffness_bias_v1/formal_holm/thresholds.json",
+        "output/isaaclab_jelly/newton-direct-full-20261207-v1/dense_newton/gravity_bonded_v1/stage_b/thresholds.json"
+      ],
+      "recipe": "Frozen sparse surface thresholds by model, policy and number of presses. Later closed-loop models reuse gravity calibration."
+    }
+  },
+  "source_sha256": {
+    "tmp/gel-direct-20261213-v1/packed/prior.json": "2a251ec1c5aad19737cd7dd72af56e90c7fc2d5fc07f88f7a6c39e06c9a2ab89",
+    "output/isaaclab_jelly/orthogonal-mpm-gp-20261206-v1/actions.json": "0615985918a41e26e964c49a477110677bd392a168f13809311e9d5c52200504",
+    "output/isaaclab_jelly/newton-direct-full-20261207-v1/dense_newton/gravity_bonded_v1/blind_feedback_v1/frozen.npz": "533e19e45194cbd1ed63f90b97cca46b9968d6edff95418a7eefda068aff5419",
+    "output/isaaclab_jelly/newton-direct-full-20261207-v1/dense_newton/gravity_bonded_v1/h_loop_v1/retrained.npz": "4af7892a5e4ad15edbac19f22d58fde5d774cd7d57c0f6be9c7859e2571be7c4",
+    "output/isaaclab_jelly/newton-direct-full-20261207-v1/dense_newton/gravity_bonded_v1/h_covariance_v1/cov.npz": "4bab937ba606b3f94ce3b6e89b4f1393ad23795ed13139c661981ddb7f8f4b52",
+    "tmp/gel-direct-20261213-v1/packed/model.npz": "137fce1829bbcdaacfd55b1cce44f647dd9c6c68546dc8cf7cfb90edbd9903cd",
+    "output/isaaclab_jelly/newton-direct-full-20261207-v1/dense_newton/frozen.npz": "f36a3853a195168b87e7763f345ba13451d47df2d55a497dda8354aba7c49495",
+    "output/isaaclab_jelly/newton-direct-full-20261207-v1/dense_newton/joint_covariance_v1/model.npz": "b37090544ced879ec9ccc9514b67442e12d3994942841abc0b8e1ec4ee042165",
+    "output/isaaclab_jelly/newton-direct-full-20261207-v1/dense_newton/stiffness_bias_v1/model.npz": "44847e8e9cc6190863f93ca58936a10d76d720813b51526377157e8b14f29dc7",
+    "output/isaaclab_jelly/newton-direct-full-20261207-v1/dense_newton/gravity_bonded_v1/joint_covariance_v1/model.npz": "1aa4a55b900c6f03287a44ab72b83d7fb467c986cd5d9ed05fd266e88b7a7f39",
+    "output/isaaclab_jelly/newton-direct-full-20261207-v1/dense_newton/gravity_bonded_v1/stiffness_bias_v1/model.npz": "90665b26df541f17495e2bb61dc561e40faf3b08aad77b3ec9bfff2c05b5773b",
+    "docs/newton_training_full/obs_information_forward.py": "40936be52ac214ee09ece4392ef739020d358e7569f37e85f989d0f58c023bab",
+    "docs/newton_training_full/obs_active.py": "baee1e0b5d5bf4801c3327b4a016fc084c492a7da774f0ecd29377aab3b41528",
+    "output/isaaclab_jelly/target-validation-20261203-v1/public/exterior.npz": "967bc4d2ecf1ae22b089830d76e452da5f6218a2109aa8b5e3d203325d8d4da3",
+    "output/isaaclab_jelly/target-validation-20261203-v1/public/config_full_7.json": "77fc623d286c56fa12b13748b8f3e1e35aaba63236bb1e8ef2828270b6082a23",
+    "experiments/structure_uncertainty/elastic.py": "eef131408ae0e2fd67b4e4c3f861a5fab84188e57b95de0530bf45e8a7e3e8a3",
+    "experiments/isaaclab_jelly/property_field.py": "c3ba3db1e4a01868ad1823ac2d2e61c5538e3ef0a47503a58d3fdd43eaad1315",
+    "experiments/isaaclab_jelly/event_data.py": "55f09f85916bb0fe32c0cfe27f97de2b8b22ffe384d83d02c38a58acec16a99a",
+    "experiments/uncertainty_sequences/physical_data.py": "fd655ab9a2891c380fc43cd2326eab79b387addce7c8b6c998c6e3ec326e25cf",
+    "output/isaaclab_jelly/newton-direct-full-20261207-v1/observation_information/active_contact/thresholds.json": "e0ad9d156a5f1b0edd98d84087de6f0b68b6cecf4df000d27f74e257ae66d8f8",
+    "output/isaaclab_jelly/newton-direct-full-20261207-v1/dense_newton/thresholds.json": "4cbca9906b198204270cf85c26c2b8d9ecc6be1a75397135a2afa98287975891",
+    "output/isaaclab_jelly/newton-direct-full-20261207-v1/dense_newton/stiffness_bias_v1/formal_holm/thresholds.json": "6db6e636f0456e1368f5b51cbad657b96235780f467249e745485949069b8868",
+    "output/isaaclab_jelly/newton-direct-full-20261207-v1/dense_newton/gravity_bonded_v1/stage_b/thresholds.json": "0692c5689c65a40193e41105daa35143a08d20f3ae8a9706e14d46fdb0ef5f44"
+  }
+}

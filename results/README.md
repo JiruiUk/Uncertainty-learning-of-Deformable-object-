@@ -7,3 +7,11 @@
 In the December 15 keys, the first letter selects old (O, K) or new (N, ΔH) inference. The second selects old or new planning. A uses the object's own path and B uses its partner's actions with the receiving object's own readings. R denotes a random path with no planner. Thus NOA versus OOA changes only inference and NNA versus NOA changes only the path.
 
 For 16 December, the first letter still identifies the sensitivity matrix. The second letter identifies the covariance source, with P denoting the original deployed covariance. See the [version guide](../docs/versions.md).
+
+## Fixed-path covariance study
+
+The [16 December analysis](../docs/covariance.md) compares two sensitivity matrices with three covariance sources. `covariance_test.json` contains all aggregate comparisons and the decision. `covariance_metrics.csv` and `reliability.csv` contain the tabular outputs. `covariance_audit.json` records independent checks of the archive and the intervals.
+
+`covariance_random.npz` retains the primary random-path measurements at step 12. The six model columns follow `cells`. `p`, `bias` and `brier` include every object, `ap` and `recall` use positives, and `fpr` uses negatives. Arrays are in original pair order. The verification script resamples 384 complete pairs, recalculating the positive denominator and taking the absolute value of the mean bias inside each draw.
+
+Run `python -m deformation.verify` from the repository root to verify hashes and independently reconstruct the headline intervals.
