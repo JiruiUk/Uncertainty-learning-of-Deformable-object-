@@ -1,0 +1,4 @@
+# CPU reference environment uses Python 3.10, NumPy 2.2.6, SciPy 1.15.3 and PyTorch 2.5.1.
+numpy>=1.26,<3
+scipy>=1.11,<2
+torch>=2.5,<3
