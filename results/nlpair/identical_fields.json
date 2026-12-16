@@ -1,0 +1,20 @@
+{
+  "total": 288,
+  "equal": {
+    "object_id": 0,
+    "action_id": 288,
+    "material_sha": 288,
+    "displacement": 0,
+    "visible": 190,
+    "force_n": 0,
+    "probe_m": 0,
+    "time_s": 288,
+    "contact_point_m": 288,
+    "contact_normal": 288,
+    "direction": 288,
+    "nominal_depth_m": 288,
+    "clear_hover_gap_m": 288,
+    "settle_last": 288,
+    "settle_min_det": 288
+  }
+}

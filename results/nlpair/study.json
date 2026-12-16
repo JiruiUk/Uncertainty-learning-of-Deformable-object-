@@ -1,0 +1,30 @@
+{
+  "time": 1797424584.5965033,
+  "stream": 1441,
+  "seed": 14410101,
+  "protocol": "5065736f774e946226048161b9b4dc1bcf17ece88b9d10d49ba719374858e79f",
+  "camera": 14410102,
+  "bootstrap": 14410111,
+  "labels": [
+    "zero",
+    "A2z0",
+    "A6z0",
+    "A18z0",
+    "B6z0",
+    "AB6z0",
+    "A2z10",
+    "A6z10",
+    "A18z10",
+    "B6z10",
+    "AB6z10",
+    "A2z20",
+    "A6z20",
+    "A18z20",
+    "B6z20",
+    "AB6z20",
+    "repeatA6z10"
+  ],
+  "groups": 24,
+  "workers": 8,
+  "contacts": 4896
+}
