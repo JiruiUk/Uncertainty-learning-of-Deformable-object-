@@ -4,6 +4,8 @@ These research modules contain the experiment kernels for the 9–16 December 20
 
 ## Run the two-chain filter
 
+For the separate controlled experiments, see the [matched recordings and analysis guide](../results/nlpair/README.md). Run `python -m research.nlpair --pixels` to reconstruct the camera measurements and check all published paired effects. This uses the same frozen model and never starts a new simulation.
+
 Run these commands from the repository root in a Python virtual environment. The CPU implementation was checked with Python 3.10, NumPy 2.2.6, SciPy 1.15.3 and PyTorch 2.5.1.
 
 ```sh

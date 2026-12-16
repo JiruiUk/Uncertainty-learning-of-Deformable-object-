@@ -1,5 +1,16 @@
 # Evaluation data
 
+## Active sensing and buried targets
+
+| Study | Reusable data |
+| --- | --- |
+| [Active sensing](../docs/active-feedback.md) | [Effect estimates](active_feedback/estimates.csv), archived summaries and figures from the preceding experiments |
+| [Known-mask comparison](../docs/known-mask.md) | [Four conditions](known_mask/results.json) and their [audit](known_mask/audit.json) |
+| [Depth and background](../docs/depth-response.md) | [Responses](depth_response/response.csv), [paired statistics](depth_response/effects.csv) and a [NumPy check](depth_response/check.py) |
+| [Matched depth and contrast controls](../docs/nonlinearity.md) | [All 4,896 recordings, readouts, uncertainty intervals and replication instructions](nlpair/README.md) |
+
+## Blind evaluation and covariance calibration
+
 - `blind_test.json` contains full aggregate results from the 15 December 2026 blind loop, including all budgets, arms, confidence intervals, calibration and decision flags. Cell-wise inclusion ranking uses spatial average precision (AP). IoU compares thresholded regions with the true masks. AP and IoU average over the 530 positive objects. False positives use 238 negatives.
 - `paired_scores.npz` contains the original order and positive indicator for 768 objects, plus per-positive AP and IoU at contact 12 for seven arms. Each two consecutive entries in `order` form an exchange pair. Positive scores follow `order[positive]`. Keep both members together in every bootstrap draw and recompute the positive denominator.
 - `covariance_holdout.json` is the separate 16 December fit check on 20 known materials, with camera noise excluded. `chi` is the normalised squared whitened residual, `hit` the fraction inside a nominal 90% interval, and `nll` the negative log density per channel. It does not measure blind localisation.

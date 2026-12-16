@@ -4,7 +4,19 @@ Can a sequence of presses reveal a stiff region hidden inside a soft object? Thi
 
 **Current model · `delta_h`** combines the corrected displacement response with a learned cross-contact error kernel. In the 15 December 2026 blind test, average precision for locating stiff cells rose from **0.3165 to 0.4364** after 12 presses. With the original path held fixed, the new estimator reached **0.4352**. Most of the gain came from interpreting the readings more accurately. The extra benefit of changing the planner remains uncertain.
 
-[Run a fresh Newton experiment](docs/newton.md) · [All model versions](docs/versions.md) · [Research code](research/README.md) · [Weights and checksums](weights/README.md) · [16 December results](docs/covariance.md) · [Interactive report](report/index.html)
+[Run a fresh Newton experiment](docs/newton.md) · [All model versions](docs/versions.md) · [Research code](research/README.md) · [Weights and checksums](weights/README.md) · [Interactive report](report/index.html)
+
+## 16 December 2026 · How much information survives at depth?
+
+We held the estimator and planner fixed and collected **4,896 Newton contacts** on 24 matched backgrounds. Moving a sixfold-stiffer inclusion from the surface to 10 mm below it reduced the measured gain along the model's predicted direction from **1.246 to 0.574**. Repeating the buried condition confirmed the drop. Repeated presses also varied enough to make the evidence for strong material nonlinearity inconclusive.
+
+| Research question | Evidence |
+| --- | --- |
+| What did adaptive contact add beyond pressing deeper? | [Active sensing experiments, controls and negative results](docs/active-feedback.md) |
+| Did a new covariance fix underestimation? | [Fixed-path covariance comparison](docs/covariance.md) |
+| How much does knowing the true location help? | [Four-way known-mask study](docs/known-mask.md) |
+| Does the smooth background absorb the missing stiffness? | [Depth and background analysis](docs/depth-response.md) |
+| Can the model distinguish buried targets? | [Matched experiment](docs/nonlinearity.md) · [Protocol](docs/nonlinearity-protocol.md) · [Recordings and replication](results/nlpair/README.md) |
 
 ## Start here
 
@@ -20,7 +32,7 @@ python -m newton_lab.view runs/first
 
 Open `runs/first/view_01.html` to rotate the surface and inspect the press at 6 frames/s. The [experiment guide](docs/newton.md) covers adaptive and random paths, materials, all 14 support configurations, camera checks and model comparisons. The [paired benchmark](docs/newton-paired.md) reproduces the December 15 study design with fresh measurements.
 
-**To explore the experiments without Python**, clone the repository and open `report/index.html` in a browser. GitHub shows the file as source. The English report runs offline with seven embedded videos, a nine-step explanation of the inference loop, interactive 3D posterior maps and ten paired bootstrap demonstrations. The final section shows the [16 December covariance study](docs/covariance.md) on five archived paths.
+**To explore the experiments without Python**, clone the repository and open `report/index.html` in a browser. GitHub shows the file as source. The English report runs offline with seven embedded videos, a nine-step explanation of the inference loop, interactive 3D posterior maps and ten paired bootstrap demonstrations. It also covers the covariance replay and the matched depth experiment.
 
 **To replay the model**, use a virtual environment with Python 3.10 or 3.11. These commands run from the repository root. No simulator, cluster account or GPU is needed for the recorded example.
 
@@ -75,6 +87,15 @@ AP measures how highly true stiff cells rank. At the frozen operating threshold 
 The 16 December covariance refit reduced centre probability bias but decreased AP on fixed random paths by 0.0171 and increased false positives from 12 to 48 of 238. It remains an experimental option. These tests used simulation. The reported validation of the latest models used fully bonded bases under gravity. Performance under sliding, partial support and real cameras remains open.
 
 ## Reproducibility
+
+With NumPy and SciPy installed, the following checks use the recorded measurements without starting a simulation. Add `--pixels` to the first command to reconstruct all 4,896 camera readouts.
+
+```sh
+python -m research.nlpair
+python results/depth_response/check.py
+```
+
+To run the full test suites, install the [research dependencies](requirements.txt).
 
 ```sh
 python -m unittest discover -s tests -v
