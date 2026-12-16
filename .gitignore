@@ -11,3 +11,4 @@ dist/
 *.log
 local_data/
 runs/
+.venv-newton/

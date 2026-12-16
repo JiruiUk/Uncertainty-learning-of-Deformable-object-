@@ -1,0 +1,8 @@
+# For Python 3.12. See docs/newton-install.md for required package indexes.
+isaaclab==3.0.0
+newton[sim]==1.6.1
+warp-lang==1.17.0
+torch==2.11.0+cu130
+torchvision==0.26.0+cu130
+numpy==2.5.5
+scipy==1.18.1
