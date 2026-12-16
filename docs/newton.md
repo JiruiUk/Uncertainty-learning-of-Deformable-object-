@@ -145,3 +145,18 @@ python -m unittest newton_lab.backend.test_backend -v
 ```
 
 To include two native Newton contacts in the second test command, set `NEWTON_LAB_GPU_TESTS=1` in the environment beforehand. The simulation experiments start with a newly generated scene and use the [released weights](../weights/README.md). Rebuilding the historical training panels and fitting every version from random initialization is a separate task. The repository includes [calibration routines](../research/README.md#refitting-and-provenance), without the complete historical training archive or private cluster scheduler.
+
+### Release checks
+
+The Windows validation used an RTX 5070 Ti, Python 3.12 and an isolated environment built from verified cached wheels. The pinned environment passed dependency checks. A clean export of the tracked files passed 67 tests, including the native two-contact test. The Linux and online installation commands have not been exercised in this validation.
+
+| Check | Result |
+| --- | --- |
+| Regenerate the historical blind cohort | All 768 stiffness fields and inclusion masks matched the archive. |
+| Recalculate the 12 archived camera observations | Maximum absolute coefficient difference below 1e-12. |
+| Simulate the 12 reference actions again | All contacts completed. Per-press RMS displacement differences on jointly visible markers ranged from 0.008 to 0.122 pixels in one run. |
+| Check the support settings | All 14 completed a GPU press with action 136 on object 0423. This checks mechanical execution only. |
+| Run a fresh pair on objects 215 and 496 | 85 unique physical contacts and 240 posterior updates across the ten arms. |
+| Rescore the full archived 384-pair comparison | The AP difference of +0.1200 and paired 95% interval [+0.1003, +0.1399] matched the published comparison. |
+
+The full population result above comes from rescoring existing simulations. Only the two-object check exercised the entire comparison with fresh contacts. Running the full cohort requires the [paired experiment commands](newton-paired.md#complete-and-score-the-cohort).
