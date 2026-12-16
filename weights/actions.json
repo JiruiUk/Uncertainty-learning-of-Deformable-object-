@@ -1,0 +1,7652 @@
+[
+  {
+    "index": 0,
+    "face": 0,
+    "position": 0,
+    "angle_deg": -15.0,
+    "tangent": [
+      0.0,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_07428bdfa4ebc5e455",
+      "point": [
+        0.0,
+        0.0,
+        0.06
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        -0.25881904510252074,
+        0.9659258262890683
+      ]
+    }
+  },
+  {
+    "index": 1,
+    "face": 0,
+    "position": 0,
+    "angle_deg": 0.0,
+    "tangent": [
+      0.0,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_9485cacc965bdc36bf",
+      "point": [
+        0.0,
+        0.0,
+        0.06
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "index": 2,
+    "face": 0,
+    "position": 0,
+    "angle_deg": 15.0,
+    "tangent": [
+      0.0,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_575dd54ef6c4751ea3",
+      "point": [
+        0.0,
+        0.0,
+        0.06
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        0.25881904510252074,
+        0.9659258262890683
+      ]
+    }
+  },
+  {
+    "index": 3,
+    "face": 0,
+    "position": 0,
+    "angle_deg": -15.0,
+    "tangent": [
+      0.0,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_ae35985099faeca4a3",
+      "point": [
+        0.0,
+        0.0,
+        0.06
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        -0.25881904510252074,
+        0.9659258262890683
+      ]
+    }
+  },
+  {
+    "index": 4,
+    "face": 0,
+    "position": 0,
+    "angle_deg": 0.0,
+    "tangent": [
+      0.0,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_367342442513e98ea4",
+      "point": [
+        0.0,
+        0.0,
+        0.06
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "index": 5,
+    "face": 0,
+    "position": 0,
+    "angle_deg": 15.0,
+    "tangent": [
+      0.0,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_8423602cda5350c3f8",
+      "point": [
+        0.0,
+        0.0,
+        0.06
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        0.25881904510252074,
+        0.9659258262890683
+      ]
+    }
+  },
+  {
+    "index": 6,
+    "face": 0,
+    "position": 1,
+    "angle_deg": -15.0,
+    "tangent": [
+      -0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_575bae10b136b298d4",
+      "point": [
+        0.0,
+        -0.01,
+        0.06
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        -0.25881904510252074,
+        0.9659258262890683
+      ]
+    }
+  },
+  {
+    "index": 7,
+    "face": 0,
+    "position": 1,
+    "angle_deg": 0.0,
+    "tangent": [
+      -0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_f97852cdab82b627ac",
+      "point": [
+        0.0,
+        -0.01,
+        0.06
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "index": 8,
+    "face": 0,
+    "position": 1,
+    "angle_deg": 15.0,
+    "tangent": [
+      -0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_2527176522bb09a760",
+      "point": [
+        0.0,
+        -0.01,
+        0.06
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        0.25881904510252074,
+        0.9659258262890683
+      ]
+    }
+  },
+  {
+    "index": 9,
+    "face": 0,
+    "position": 1,
+    "angle_deg": -15.0,
+    "tangent": [
+      -0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_8f35923b326711d43a",
+      "point": [
+        0.0,
+        -0.01,
+        0.06
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        -0.25881904510252074,
+        0.9659258262890683
+      ]
+    }
+  },
+  {
+    "index": 10,
+    "face": 0,
+    "position": 1,
+    "angle_deg": 0.0,
+    "tangent": [
+      -0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_80451ac0238fefa8e1",
+      "point": [
+        0.0,
+        -0.01,
+        0.06
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "index": 11,
+    "face": 0,
+    "position": 1,
+    "angle_deg": 15.0,
+    "tangent": [
+      -0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_c5b68dec9e1e17d82d",
+      "point": [
+        0.0,
+        -0.01,
+        0.06
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        0.25881904510252074,
+        0.9659258262890683
+      ]
+    }
+  },
+  {
+    "index": 12,
+    "face": 0,
+    "position": 2,
+    "angle_deg": -15.0,
+    "tangent": [
+      0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_9256791c3914f6369e",
+      "point": [
+        0.0,
+        0.01,
+        0.06
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        -0.25881904510252074,
+        0.9659258262890683
+      ]
+    }
+  },
+  {
+    "index": 13,
+    "face": 0,
+    "position": 2,
+    "angle_deg": 0.0,
+    "tangent": [
+      0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_6010750d3c9f5a645b",
+      "point": [
+        0.0,
+        0.01,
+        0.06
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "index": 14,
+    "face": 0,
+    "position": 2,
+    "angle_deg": 15.0,
+    "tangent": [
+      0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_a1d31accbc1c2b7cf8",
+      "point": [
+        0.0,
+        0.01,
+        0.06
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        0.25881904510252074,
+        0.9659258262890683
+      ]
+    }
+  },
+  {
+    "index": 15,
+    "face": 0,
+    "position": 2,
+    "angle_deg": -15.0,
+    "tangent": [
+      0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_5ceb0e153b9916b7af",
+      "point": [
+        0.0,
+        0.01,
+        0.06
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        -0.25881904510252074,
+        0.9659258262890683
+      ]
+    }
+  },
+  {
+    "index": 16,
+    "face": 0,
+    "position": 2,
+    "angle_deg": 0.0,
+    "tangent": [
+      0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_49e79b79375fac13b5",
+      "point": [
+        0.0,
+        0.01,
+        0.06
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "index": 17,
+    "face": 0,
+    "position": 2,
+    "angle_deg": 15.0,
+    "tangent": [
+      0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_66baaf78892df716a7",
+      "point": [
+        0.0,
+        0.01,
+        0.06
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        0.25881904510252074,
+        0.9659258262890683
+      ]
+    }
+  },
+  {
+    "index": 18,
+    "face": 0,
+    "position": 3,
+    "angle_deg": -15.0,
+    "tangent": [
+      0.0,
+      -0.01
+    ],
+    "pose": {
+      "key": "seq_d1ea91feef41664643",
+      "point": [
+        0.01,
+        0.0,
+        0.06
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        -0.25881904510252074,
+        0.9659258262890683
+      ]
+    }
+  },
+  {
+    "index": 19,
+    "face": 0,
+    "position": 3,
+    "angle_deg": 0.0,
+    "tangent": [
+      0.0,
+      -0.01
+    ],
+    "pose": {
+      "key": "seq_d951403498bbe8c913",
+      "point": [
+        0.01,
+        0.0,
+        0.06
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "index": 20,
+    "face": 0,
+    "position": 3,
+    "angle_deg": 15.0,
+    "tangent": [
+      0.0,
+      -0.01
+    ],
+    "pose": {
+      "key": "seq_ea34505233073514ad",
+      "point": [
+        0.01,
+        0.0,
+        0.06
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        0.25881904510252074,
+        0.9659258262890683
+      ]
+    }
+  },
+  {
+    "index": 21,
+    "face": 0,
+    "position": 3,
+    "angle_deg": -15.0,
+    "tangent": [
+      0.0,
+      -0.01
+    ],
+    "pose": {
+      "key": "seq_e45eb00ef180902761",
+      "point": [
+        0.01,
+        0.0,
+        0.06
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        -0.25881904510252074,
+        0.9659258262890683
+      ]
+    }
+  },
+  {
+    "index": 22,
+    "face": 0,
+    "position": 3,
+    "angle_deg": 0.0,
+    "tangent": [
+      0.0,
+      -0.01
+    ],
+    "pose": {
+      "key": "seq_bab16312fe6be41fe6",
+      "point": [
+        0.01,
+        0.0,
+        0.06
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "index": 23,
+    "face": 0,
+    "position": 3,
+    "angle_deg": 15.0,
+    "tangent": [
+      0.0,
+      -0.01
+    ],
+    "pose": {
+      "key": "seq_f6e44695906e82db0e",
+      "point": [
+        0.01,
+        0.0,
+        0.06
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        0.25881904510252074,
+        0.9659258262890683
+      ]
+    }
+  },
+  {
+    "index": 24,
+    "face": 0,
+    "position": 4,
+    "angle_deg": -15.0,
+    "tangent": [
+      0.0,
+      0.01
+    ],
+    "pose": {
+      "key": "seq_7a8cfa3a747bebc8b3",
+      "point": [
+        -0.01,
+        0.0,
+        0.06
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        -0.25881904510252074,
+        0.9659258262890683
+      ]
+    }
+  },
+  {
+    "index": 25,
+    "face": 0,
+    "position": 4,
+    "angle_deg": 0.0,
+    "tangent": [
+      0.0,
+      0.01
+    ],
+    "pose": {
+      "key": "seq_5bade6fb1d07a707ef",
+      "point": [
+        -0.01,
+        0.0,
+        0.06
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "index": 26,
+    "face": 0,
+    "position": 4,
+    "angle_deg": 15.0,
+    "tangent": [
+      0.0,
+      0.01
+    ],
+    "pose": {
+      "key": "seq_a192c489a28216832d",
+      "point": [
+        -0.01,
+        0.0,
+        0.06
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        0.25881904510252074,
+        0.9659258262890683
+      ]
+    }
+  },
+  {
+    "index": 27,
+    "face": 0,
+    "position": 4,
+    "angle_deg": -15.0,
+    "tangent": [
+      0.0,
+      0.01
+    ],
+    "pose": {
+      "key": "seq_cd9032e6bf4b57a38f",
+      "point": [
+        -0.01,
+        0.0,
+        0.06
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        -0.25881904510252074,
+        0.9659258262890683
+      ]
+    }
+  },
+  {
+    "index": 28,
+    "face": 0,
+    "position": 4,
+    "angle_deg": 0.0,
+    "tangent": [
+      0.0,
+      0.01
+    ],
+    "pose": {
+      "key": "seq_4ba1e8c6d0a2e61cea",
+      "point": [
+        -0.01,
+        0.0,
+        0.06
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  },
+  {
+    "index": 29,
+    "face": 0,
+    "position": 4,
+    "angle_deg": 15.0,
+    "tangent": [
+      0.0,
+      0.01
+    ],
+    "pose": {
+      "key": "seq_61edea70a1656e6fac",
+      "point": [
+        -0.01,
+        0.0,
+        0.06
+      ],
+      "normal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        0.25881904510252074,
+        0.9659258262890683
+      ]
+    }
+  },
+  {
+    "index": 30,
+    "face": 1,
+    "position": 0,
+    "angle_deg": -15.0,
+    "tangent": [
+      0.0,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_e106d5b92b28e8abe6",
+      "point": [
+        0.03,
+        0.0,
+        0.03
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.9659258262890683,
+        0.0,
+        -0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 31,
+    "face": 1,
+    "position": 0,
+    "angle_deg": 0.0,
+    "tangent": [
+      0.0,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_367b339bfcb5903b10",
+      "point": [
+        0.03,
+        0.0,
+        0.03
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "index": 32,
+    "face": 1,
+    "position": 0,
+    "angle_deg": 15.0,
+    "tangent": [
+      0.0,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_b6c96762febd6effd1",
+      "point": [
+        0.03,
+        0.0,
+        0.03
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.9659258262890683,
+        0.0,
+        0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 33,
+    "face": 1,
+    "position": 0,
+    "angle_deg": -15.0,
+    "tangent": [
+      0.0,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_a60ac11f74c722acb5",
+      "point": [
+        0.03,
+        0.0,
+        0.03
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.9659258262890683,
+        0.0,
+        -0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 34,
+    "face": 1,
+    "position": 0,
+    "angle_deg": 0.0,
+    "tangent": [
+      0.0,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_b18171e4dce31aac34",
+      "point": [
+        0.03,
+        0.0,
+        0.03
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "index": 35,
+    "face": 1,
+    "position": 0,
+    "angle_deg": 15.0,
+    "tangent": [
+      0.0,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_f145b4abbdc2d59edc",
+      "point": [
+        0.03,
+        0.0,
+        0.03
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.9659258262890683,
+        0.0,
+        0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 36,
+    "face": 1,
+    "position": 1,
+    "angle_deg": -15.0,
+    "tangent": [
+      -0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_a23a7f1a696893f85a",
+      "point": [
+        0.03,
+        0.0,
+        0.019999999999999997
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.9659258262890683,
+        0.0,
+        -0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 37,
+    "face": 1,
+    "position": 1,
+    "angle_deg": 0.0,
+    "tangent": [
+      -0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_e6cb1f5150902de91c",
+      "point": [
+        0.03,
+        0.0,
+        0.019999999999999997
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "index": 38,
+    "face": 1,
+    "position": 1,
+    "angle_deg": 15.0,
+    "tangent": [
+      -0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_05c58c6d1e85e6f715",
+      "point": [
+        0.03,
+        0.0,
+        0.019999999999999997
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.9659258262890683,
+        0.0,
+        0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 39,
+    "face": 1,
+    "position": 1,
+    "angle_deg": -15.0,
+    "tangent": [
+      -0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_5a50fbf904239c20c8",
+      "point": [
+        0.03,
+        0.0,
+        0.019999999999999997
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.9659258262890683,
+        0.0,
+        -0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 40,
+    "face": 1,
+    "position": 1,
+    "angle_deg": 0.0,
+    "tangent": [
+      -0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_b7f4a37f11806e4808",
+      "point": [
+        0.03,
+        0.0,
+        0.019999999999999997
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "index": 41,
+    "face": 1,
+    "position": 1,
+    "angle_deg": 15.0,
+    "tangent": [
+      -0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_52da2731d6c7d5905e",
+      "point": [
+        0.03,
+        0.0,
+        0.019999999999999997
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.9659258262890683,
+        0.0,
+        0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 42,
+    "face": 1,
+    "position": 2,
+    "angle_deg": -15.0,
+    "tangent": [
+      0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_34cc65e4ef08e86c49",
+      "point": [
+        0.03,
+        0.0,
+        0.04
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.9659258262890683,
+        0.0,
+        -0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 43,
+    "face": 1,
+    "position": 2,
+    "angle_deg": 0.0,
+    "tangent": [
+      0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_96848ce7ac09026378",
+      "point": [
+        0.03,
+        0.0,
+        0.04
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "index": 44,
+    "face": 1,
+    "position": 2,
+    "angle_deg": 15.0,
+    "tangent": [
+      0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_537174721b68a5db1f",
+      "point": [
+        0.03,
+        0.0,
+        0.04
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.9659258262890683,
+        0.0,
+        0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 45,
+    "face": 1,
+    "position": 2,
+    "angle_deg": -15.0,
+    "tangent": [
+      0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_09f6204e37b20f7da5",
+      "point": [
+        0.03,
+        0.0,
+        0.04
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.9659258262890683,
+        0.0,
+        -0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 46,
+    "face": 1,
+    "position": 2,
+    "angle_deg": 0.0,
+    "tangent": [
+      0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_660dabc26426d8c753",
+      "point": [
+        0.03,
+        0.0,
+        0.04
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "index": 47,
+    "face": 1,
+    "position": 2,
+    "angle_deg": 15.0,
+    "tangent": [
+      0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_d9b61d6b006a5a41c0",
+      "point": [
+        0.03,
+        0.0,
+        0.04
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.9659258262890683,
+        0.0,
+        0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 48,
+    "face": 1,
+    "position": 3,
+    "angle_deg": -15.0,
+    "tangent": [
+      0.0,
+      -0.01
+    ],
+    "pose": {
+      "key": "seq_fc8940d04f63eb7895",
+      "point": [
+        0.03,
+        0.01,
+        0.03
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.9659258262890683,
+        0.0,
+        -0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 49,
+    "face": 1,
+    "position": 3,
+    "angle_deg": 0.0,
+    "tangent": [
+      0.0,
+      -0.01
+    ],
+    "pose": {
+      "key": "seq_072a313534cd728ae1",
+      "point": [
+        0.03,
+        0.01,
+        0.03
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "index": 50,
+    "face": 1,
+    "position": 3,
+    "angle_deg": 15.0,
+    "tangent": [
+      0.0,
+      -0.01
+    ],
+    "pose": {
+      "key": "seq_9ed3c4143f0293151d",
+      "point": [
+        0.03,
+        0.01,
+        0.03
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.9659258262890683,
+        0.0,
+        0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 51,
+    "face": 1,
+    "position": 3,
+    "angle_deg": -15.0,
+    "tangent": [
+      0.0,
+      -0.01
+    ],
+    "pose": {
+      "key": "seq_82be9e91dacdb698a3",
+      "point": [
+        0.03,
+        0.01,
+        0.03
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.9659258262890683,
+        0.0,
+        -0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 52,
+    "face": 1,
+    "position": 3,
+    "angle_deg": 0.0,
+    "tangent": [
+      0.0,
+      -0.01
+    ],
+    "pose": {
+      "key": "seq_03a1830c757f38d90a",
+      "point": [
+        0.03,
+        0.01,
+        0.03
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "index": 53,
+    "face": 1,
+    "position": 3,
+    "angle_deg": 15.0,
+    "tangent": [
+      0.0,
+      -0.01
+    ],
+    "pose": {
+      "key": "seq_b92bbe31e63f77f040",
+      "point": [
+        0.03,
+        0.01,
+        0.03
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.9659258262890683,
+        0.0,
+        0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 54,
+    "face": 1,
+    "position": 4,
+    "angle_deg": -15.0,
+    "tangent": [
+      0.0,
+      0.01
+    ],
+    "pose": {
+      "key": "seq_fc07dfa967617ef524",
+      "point": [
+        0.03,
+        -0.01,
+        0.03
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.9659258262890683,
+        0.0,
+        -0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 55,
+    "face": 1,
+    "position": 4,
+    "angle_deg": 0.0,
+    "tangent": [
+      0.0,
+      0.01
+    ],
+    "pose": {
+      "key": "seq_f82800e06f37c274a2",
+      "point": [
+        0.03,
+        -0.01,
+        0.03
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "index": 56,
+    "face": 1,
+    "position": 4,
+    "angle_deg": 15.0,
+    "tangent": [
+      0.0,
+      0.01
+    ],
+    "pose": {
+      "key": "seq_2fd96fd907414e582a",
+      "point": [
+        0.03,
+        -0.01,
+        0.03
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.9659258262890683,
+        0.0,
+        0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 57,
+    "face": 1,
+    "position": 4,
+    "angle_deg": -15.0,
+    "tangent": [
+      0.0,
+      0.01
+    ],
+    "pose": {
+      "key": "seq_96278f9c360f0a47f0",
+      "point": [
+        0.03,
+        -0.01,
+        0.03
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.9659258262890683,
+        0.0,
+        -0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 58,
+    "face": 1,
+    "position": 4,
+    "angle_deg": 0.0,
+    "tangent": [
+      0.0,
+      0.01
+    ],
+    "pose": {
+      "key": "seq_45fc73354488c73db3",
+      "point": [
+        0.03,
+        -0.01,
+        0.03
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "index": 59,
+    "face": 1,
+    "position": 4,
+    "angle_deg": 15.0,
+    "tangent": [
+      0.0,
+      0.01
+    ],
+    "pose": {
+      "key": "seq_485d26085d056aae4b",
+      "point": [
+        0.03,
+        -0.01,
+        0.03
+      ],
+      "normal": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.9659258262890683,
+        0.0,
+        0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 60,
+    "face": 2,
+    "position": 0,
+    "angle_deg": -15.0,
+    "tangent": [
+      0.0,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_eee5bd114ab3da8c92",
+      "point": [
+        -0.03,
+        0.0,
+        0.03
+      ],
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        -0.9659258262890683,
+        0.0,
+        0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 61,
+    "face": 2,
+    "position": 0,
+    "angle_deg": 0.0,
+    "tangent": [
+      0.0,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_0c0a3aba56bc735062",
+      "point": [
+        -0.03,
+        0.0,
+        0.03
+      ],
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        -1.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "index": 62,
+    "face": 2,
+    "position": 0,
+    "angle_deg": 15.0,
+    "tangent": [
+      0.0,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_6ad68c49d66ae65c95",
+      "point": [
+        -0.03,
+        0.0,
+        0.03
+      ],
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        -0.9659258262890683,
+        0.0,
+        -0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 63,
+    "face": 2,
+    "position": 0,
+    "angle_deg": -15.0,
+    "tangent": [
+      0.0,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_aa502ac1034e7f5f10",
+      "point": [
+        -0.03,
+        0.0,
+        0.03
+      ],
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        -0.9659258262890683,
+        0.0,
+        0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 64,
+    "face": 2,
+    "position": 0,
+    "angle_deg": 0.0,
+    "tangent": [
+      0.0,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_bc18924e1b18e4d2a5",
+      "point": [
+        -0.03,
+        0.0,
+        0.03
+      ],
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        -1.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "index": 65,
+    "face": 2,
+    "position": 0,
+    "angle_deg": 15.0,
+    "tangent": [
+      0.0,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_0f0902bdfe40a8b12e",
+      "point": [
+        -0.03,
+        0.0,
+        0.03
+      ],
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        -0.9659258262890683,
+        0.0,
+        -0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 66,
+    "face": 2,
+    "position": 1,
+    "angle_deg": -15.0,
+    "tangent": [
+      -0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_b187862d94684d5ddc",
+      "point": [
+        -0.03,
+        0.0,
+        0.04
+      ],
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        -0.9659258262890683,
+        0.0,
+        0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 67,
+    "face": 2,
+    "position": 1,
+    "angle_deg": 0.0,
+    "tangent": [
+      -0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_3c6128d2c04dcb46bd",
+      "point": [
+        -0.03,
+        0.0,
+        0.04
+      ],
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        -1.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "index": 68,
+    "face": 2,
+    "position": 1,
+    "angle_deg": 15.0,
+    "tangent": [
+      -0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_aff8d1a47f2dec1226",
+      "point": [
+        -0.03,
+        0.0,
+        0.04
+      ],
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        -0.9659258262890683,
+        0.0,
+        -0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 69,
+    "face": 2,
+    "position": 1,
+    "angle_deg": -15.0,
+    "tangent": [
+      -0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_900e6e4362118042ff",
+      "point": [
+        -0.03,
+        0.0,
+        0.04
+      ],
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        -0.9659258262890683,
+        0.0,
+        0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 70,
+    "face": 2,
+    "position": 1,
+    "angle_deg": 0.0,
+    "tangent": [
+      -0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_52b740caafddc26d56",
+      "point": [
+        -0.03,
+        0.0,
+        0.04
+      ],
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        -1.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "index": 71,
+    "face": 2,
+    "position": 1,
+    "angle_deg": 15.0,
+    "tangent": [
+      -0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_e5cb844c6afdd5c5a6",
+      "point": [
+        -0.03,
+        0.0,
+        0.04
+      ],
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        -0.9659258262890683,
+        0.0,
+        -0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 72,
+    "face": 2,
+    "position": 2,
+    "angle_deg": -15.0,
+    "tangent": [
+      0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_681c527d4b28a17187",
+      "point": [
+        -0.03,
+        0.0,
+        0.019999999999999997
+      ],
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        -0.9659258262890683,
+        0.0,
+        0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 73,
+    "face": 2,
+    "position": 2,
+    "angle_deg": 0.0,
+    "tangent": [
+      0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_feffd8870716785007",
+      "point": [
+        -0.03,
+        0.0,
+        0.019999999999999997
+      ],
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        -1.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "index": 74,
+    "face": 2,
+    "position": 2,
+    "angle_deg": 15.0,
+    "tangent": [
+      0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_aea88143119c4b4fd8",
+      "point": [
+        -0.03,
+        0.0,
+        0.019999999999999997
+      ],
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        -0.9659258262890683,
+        0.0,
+        -0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 75,
+    "face": 2,
+    "position": 2,
+    "angle_deg": -15.0,
+    "tangent": [
+      0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_9cb675f28f221e7715",
+      "point": [
+        -0.03,
+        0.0,
+        0.019999999999999997
+      ],
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        -0.9659258262890683,
+        0.0,
+        0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 76,
+    "face": 2,
+    "position": 2,
+    "angle_deg": 0.0,
+    "tangent": [
+      0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_f3c0dcbaf0047c9c62",
+      "point": [
+        -0.03,
+        0.0,
+        0.019999999999999997
+      ],
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        -1.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "index": 77,
+    "face": 2,
+    "position": 2,
+    "angle_deg": 15.0,
+    "tangent": [
+      0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_a2fe29f1903f719786",
+      "point": [
+        -0.03,
+        0.0,
+        0.019999999999999997
+      ],
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        -0.9659258262890683,
+        0.0,
+        -0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 78,
+    "face": 2,
+    "position": 3,
+    "angle_deg": -15.0,
+    "tangent": [
+      0.0,
+      -0.01
+    ],
+    "pose": {
+      "key": "seq_17b41e1afeeef68e21",
+      "point": [
+        -0.03,
+        0.01,
+        0.03
+      ],
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        -0.9659258262890683,
+        0.0,
+        0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 79,
+    "face": 2,
+    "position": 3,
+    "angle_deg": 0.0,
+    "tangent": [
+      0.0,
+      -0.01
+    ],
+    "pose": {
+      "key": "seq_bf19c97c006c74ba9e",
+      "point": [
+        -0.03,
+        0.01,
+        0.03
+      ],
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        -1.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "index": 80,
+    "face": 2,
+    "position": 3,
+    "angle_deg": 15.0,
+    "tangent": [
+      0.0,
+      -0.01
+    ],
+    "pose": {
+      "key": "seq_72f884752e8f392712",
+      "point": [
+        -0.03,
+        0.01,
+        0.03
+      ],
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        -0.9659258262890683,
+        0.0,
+        -0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 81,
+    "face": 2,
+    "position": 3,
+    "angle_deg": -15.0,
+    "tangent": [
+      0.0,
+      -0.01
+    ],
+    "pose": {
+      "key": "seq_b97852e1852491572b",
+      "point": [
+        -0.03,
+        0.01,
+        0.03
+      ],
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        -0.9659258262890683,
+        0.0,
+        0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 82,
+    "face": 2,
+    "position": 3,
+    "angle_deg": 0.0,
+    "tangent": [
+      0.0,
+      -0.01
+    ],
+    "pose": {
+      "key": "seq_d2608c3aab45212bac",
+      "point": [
+        -0.03,
+        0.01,
+        0.03
+      ],
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        -1.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "index": 83,
+    "face": 2,
+    "position": 3,
+    "angle_deg": 15.0,
+    "tangent": [
+      0.0,
+      -0.01
+    ],
+    "pose": {
+      "key": "seq_811c3451de0c1d156c",
+      "point": [
+        -0.03,
+        0.01,
+        0.03
+      ],
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        -0.9659258262890683,
+        0.0,
+        -0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 84,
+    "face": 2,
+    "position": 4,
+    "angle_deg": -15.0,
+    "tangent": [
+      0.0,
+      0.01
+    ],
+    "pose": {
+      "key": "seq_906c3bd294405178a8",
+      "point": [
+        -0.03,
+        -0.01,
+        0.03
+      ],
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        -0.9659258262890683,
+        0.0,
+        0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 85,
+    "face": 2,
+    "position": 4,
+    "angle_deg": 0.0,
+    "tangent": [
+      0.0,
+      0.01
+    ],
+    "pose": {
+      "key": "seq_2783859ffc5274bcd7",
+      "point": [
+        -0.03,
+        -0.01,
+        0.03
+      ],
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        -1.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "index": 86,
+    "face": 2,
+    "position": 4,
+    "angle_deg": 15.0,
+    "tangent": [
+      0.0,
+      0.01
+    ],
+    "pose": {
+      "key": "seq_7ae1fae29589f17cb6",
+      "point": [
+        -0.03,
+        -0.01,
+        0.03
+      ],
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        -0.9659258262890683,
+        0.0,
+        -0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 87,
+    "face": 2,
+    "position": 4,
+    "angle_deg": -15.0,
+    "tangent": [
+      0.0,
+      0.01
+    ],
+    "pose": {
+      "key": "seq_9023424b84421bf6ae",
+      "point": [
+        -0.03,
+        -0.01,
+        0.03
+      ],
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        -0.9659258262890683,
+        0.0,
+        0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 88,
+    "face": 2,
+    "position": 4,
+    "angle_deg": 0.0,
+    "tangent": [
+      0.0,
+      0.01
+    ],
+    "pose": {
+      "key": "seq_b81bc1cace9abe8bcb",
+      "point": [
+        -0.03,
+        -0.01,
+        0.03
+      ],
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        -1.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "index": 89,
+    "face": 2,
+    "position": 4,
+    "angle_deg": 15.0,
+    "tangent": [
+      0.0,
+      0.01
+    ],
+    "pose": {
+      "key": "seq_ff1aaf87569c0cbabb",
+      "point": [
+        -0.03,
+        -0.01,
+        0.03
+      ],
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        -0.9659258262890683,
+        0.0,
+        -0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 90,
+    "face": 3,
+    "position": 0,
+    "angle_deg": -15.0,
+    "tangent": [
+      0.0,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_5491a4a58d3c150f0f",
+      "point": [
+        0.0,
+        0.03,
+        0.03
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        0.9659258262890683,
+        0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 91,
+    "face": 3,
+    "position": 0,
+    "angle_deg": 0.0,
+    "tangent": [
+      0.0,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_e42c376b4885f1e075",
+      "point": [
+        0.0,
+        0.03,
+        0.03
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "index": 92,
+    "face": 3,
+    "position": 0,
+    "angle_deg": 15.0,
+    "tangent": [
+      0.0,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_80d1240b22f90d0a9c",
+      "point": [
+        0.0,
+        0.03,
+        0.03
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        0.9659258262890683,
+        -0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 93,
+    "face": 3,
+    "position": 0,
+    "angle_deg": -15.0,
+    "tangent": [
+      0.0,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_7ba43730b76738d2b4",
+      "point": [
+        0.0,
+        0.03,
+        0.03
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        0.9659258262890683,
+        0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 94,
+    "face": 3,
+    "position": 0,
+    "angle_deg": 0.0,
+    "tangent": [
+      0.0,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_7cd7d3d4feb3972588",
+      "point": [
+        0.0,
+        0.03,
+        0.03
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "index": 95,
+    "face": 3,
+    "position": 0,
+    "angle_deg": 15.0,
+    "tangent": [
+      0.0,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_6248e312203afb5fb1",
+      "point": [
+        0.0,
+        0.03,
+        0.03
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        0.9659258262890683,
+        -0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 96,
+    "face": 3,
+    "position": 1,
+    "angle_deg": -15.0,
+    "tangent": [
+      -0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_7b9fe95897f1b8d4d7",
+      "point": [
+        0.0,
+        0.03,
+        0.04
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        0.9659258262890683,
+        0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 97,
+    "face": 3,
+    "position": 1,
+    "angle_deg": 0.0,
+    "tangent": [
+      -0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_a8410e4bf13a3caca3",
+      "point": [
+        0.0,
+        0.03,
+        0.04
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "index": 98,
+    "face": 3,
+    "position": 1,
+    "angle_deg": 15.0,
+    "tangent": [
+      -0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_1179654d0188e9cfae",
+      "point": [
+        0.0,
+        0.03,
+        0.04
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        0.9659258262890683,
+        -0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 99,
+    "face": 3,
+    "position": 1,
+    "angle_deg": -15.0,
+    "tangent": [
+      -0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_e1c04e76b3537962e0",
+      "point": [
+        0.0,
+        0.03,
+        0.04
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        0.9659258262890683,
+        0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 100,
+    "face": 3,
+    "position": 1,
+    "angle_deg": 0.0,
+    "tangent": [
+      -0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_8bf995f1d482686fd6",
+      "point": [
+        0.0,
+        0.03,
+        0.04
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "index": 101,
+    "face": 3,
+    "position": 1,
+    "angle_deg": 15.0,
+    "tangent": [
+      -0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_970072f7dd6c7d8380",
+      "point": [
+        0.0,
+        0.03,
+        0.04
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        0.9659258262890683,
+        -0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 102,
+    "face": 3,
+    "position": 2,
+    "angle_deg": -15.0,
+    "tangent": [
+      0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_caf4a1ffa7791c26b4",
+      "point": [
+        0.0,
+        0.03,
+        0.019999999999999997
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        0.9659258262890683,
+        0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 103,
+    "face": 3,
+    "position": 2,
+    "angle_deg": 0.0,
+    "tangent": [
+      0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_e63af3f276517f7fed",
+      "point": [
+        0.0,
+        0.03,
+        0.019999999999999997
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "index": 104,
+    "face": 3,
+    "position": 2,
+    "angle_deg": 15.0,
+    "tangent": [
+      0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_5ff7ca3608ccaefb20",
+      "point": [
+        0.0,
+        0.03,
+        0.019999999999999997
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        0.9659258262890683,
+        -0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 105,
+    "face": 3,
+    "position": 2,
+    "angle_deg": -15.0,
+    "tangent": [
+      0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_725a1a07ece965eee3",
+      "point": [
+        0.0,
+        0.03,
+        0.019999999999999997
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        0.9659258262890683,
+        0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 106,
+    "face": 3,
+    "position": 2,
+    "angle_deg": 0.0,
+    "tangent": [
+      0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_4406e17f2c53245571",
+      "point": [
+        0.0,
+        0.03,
+        0.019999999999999997
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "index": 107,
+    "face": 3,
+    "position": 2,
+    "angle_deg": 15.0,
+    "tangent": [
+      0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_8764cc086339c7f2cb",
+      "point": [
+        0.0,
+        0.03,
+        0.019999999999999997
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        0.9659258262890683,
+        -0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 108,
+    "face": 3,
+    "position": 3,
+    "angle_deg": -15.0,
+    "tangent": [
+      0.0,
+      -0.01
+    ],
+    "pose": {
+      "key": "seq_ee8d7eba7d9babf091",
+      "point": [
+        0.01,
+        0.03,
+        0.03
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        0.9659258262890683,
+        0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 109,
+    "face": 3,
+    "position": 3,
+    "angle_deg": 0.0,
+    "tangent": [
+      0.0,
+      -0.01
+    ],
+    "pose": {
+      "key": "seq_554747710c8c6f1978",
+      "point": [
+        0.01,
+        0.03,
+        0.03
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "index": 110,
+    "face": 3,
+    "position": 3,
+    "angle_deg": 15.0,
+    "tangent": [
+      0.0,
+      -0.01
+    ],
+    "pose": {
+      "key": "seq_61658eb0b4a52c307d",
+      "point": [
+        0.01,
+        0.03,
+        0.03
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        0.9659258262890683,
+        -0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 111,
+    "face": 3,
+    "position": 3,
+    "angle_deg": -15.0,
+    "tangent": [
+      0.0,
+      -0.01
+    ],
+    "pose": {
+      "key": "seq_f330b9b2231135bfe7",
+      "point": [
+        0.01,
+        0.03,
+        0.03
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        0.9659258262890683,
+        0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 112,
+    "face": 3,
+    "position": 3,
+    "angle_deg": 0.0,
+    "tangent": [
+      0.0,
+      -0.01
+    ],
+    "pose": {
+      "key": "seq_1ef86b170cf5092727",
+      "point": [
+        0.01,
+        0.03,
+        0.03
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "index": 113,
+    "face": 3,
+    "position": 3,
+    "angle_deg": 15.0,
+    "tangent": [
+      0.0,
+      -0.01
+    ],
+    "pose": {
+      "key": "seq_40292bdd911670d96d",
+      "point": [
+        0.01,
+        0.03,
+        0.03
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        0.9659258262890683,
+        -0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 114,
+    "face": 3,
+    "position": 4,
+    "angle_deg": -15.0,
+    "tangent": [
+      0.0,
+      0.01
+    ],
+    "pose": {
+      "key": "seq_1d70c68a3ffab7eb8b",
+      "point": [
+        -0.01,
+        0.03,
+        0.03
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        0.9659258262890683,
+        0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 115,
+    "face": 3,
+    "position": 4,
+    "angle_deg": 0.0,
+    "tangent": [
+      0.0,
+      0.01
+    ],
+    "pose": {
+      "key": "seq_61eed40d6bdba27d22",
+      "point": [
+        -0.01,
+        0.03,
+        0.03
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "index": 116,
+    "face": 3,
+    "position": 4,
+    "angle_deg": 15.0,
+    "tangent": [
+      0.0,
+      0.01
+    ],
+    "pose": {
+      "key": "seq_a737ffb4aea2f86976",
+      "point": [
+        -0.01,
+        0.03,
+        0.03
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        0.9659258262890683,
+        -0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 117,
+    "face": 3,
+    "position": 4,
+    "angle_deg": -15.0,
+    "tangent": [
+      0.0,
+      0.01
+    ],
+    "pose": {
+      "key": "seq_5c40b2fa1a612b5858",
+      "point": [
+        -0.01,
+        0.03,
+        0.03
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        0.9659258262890683,
+        0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 118,
+    "face": 3,
+    "position": 4,
+    "angle_deg": 0.0,
+    "tangent": [
+      0.0,
+      0.01
+    ],
+    "pose": {
+      "key": "seq_387f1b9e0bd17d7a3c",
+      "point": [
+        -0.01,
+        0.03,
+        0.03
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "index": 119,
+    "face": 3,
+    "position": 4,
+    "angle_deg": 15.0,
+    "tangent": [
+      0.0,
+      0.01
+    ],
+    "pose": {
+      "key": "seq_eeee68a53a1fc7639a",
+      "point": [
+        -0.01,
+        0.03,
+        0.03
+      ],
+      "normal": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        0.9659258262890683,
+        -0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 120,
+    "face": 4,
+    "position": 0,
+    "angle_deg": -15.0,
+    "tangent": [
+      0.0,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_7be68b90233fd49aa0",
+      "point": [
+        0.0,
+        -0.03,
+        0.03
+      ],
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        -0.9659258262890683,
+        -0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 121,
+    "face": 4,
+    "position": 0,
+    "angle_deg": 0.0,
+    "tangent": [
+      0.0,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_a59c041450f8cb5f84",
+      "point": [
+        0.0,
+        -0.03,
+        0.03
+      ],
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "index": 122,
+    "face": 4,
+    "position": 0,
+    "angle_deg": 15.0,
+    "tangent": [
+      0.0,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_b83cec064bb8265342",
+      "point": [
+        0.0,
+        -0.03,
+        0.03
+      ],
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        -0.9659258262890683,
+        0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 123,
+    "face": 4,
+    "position": 0,
+    "angle_deg": -15.0,
+    "tangent": [
+      0.0,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_dbbb6d68ade39ee114",
+      "point": [
+        0.0,
+        -0.03,
+        0.03
+      ],
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        -0.9659258262890683,
+        -0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 124,
+    "face": 4,
+    "position": 0,
+    "angle_deg": 0.0,
+    "tangent": [
+      0.0,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_451fd902a2f166e762",
+      "point": [
+        0.0,
+        -0.03,
+        0.03
+      ],
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "index": 125,
+    "face": 4,
+    "position": 0,
+    "angle_deg": 15.0,
+    "tangent": [
+      0.0,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_ea775e18dc657c64f9",
+      "point": [
+        0.0,
+        -0.03,
+        0.03
+      ],
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        -0.9659258262890683,
+        0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 126,
+    "face": 4,
+    "position": 1,
+    "angle_deg": -15.0,
+    "tangent": [
+      -0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_bc75731ef3f78d49d3",
+      "point": [
+        0.0,
+        -0.03,
+        0.019999999999999997
+      ],
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        -0.9659258262890683,
+        -0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 127,
+    "face": 4,
+    "position": 1,
+    "angle_deg": 0.0,
+    "tangent": [
+      -0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_b711526433c805f119",
+      "point": [
+        0.0,
+        -0.03,
+        0.019999999999999997
+      ],
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "index": 128,
+    "face": 4,
+    "position": 1,
+    "angle_deg": 15.0,
+    "tangent": [
+      -0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_02892bcf9667adf734",
+      "point": [
+        0.0,
+        -0.03,
+        0.019999999999999997
+      ],
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        -0.9659258262890683,
+        0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 129,
+    "face": 4,
+    "position": 1,
+    "angle_deg": -15.0,
+    "tangent": [
+      -0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_2fb7089acd1b01965f",
+      "point": [
+        0.0,
+        -0.03,
+        0.019999999999999997
+      ],
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        -0.9659258262890683,
+        -0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 130,
+    "face": 4,
+    "position": 1,
+    "angle_deg": 0.0,
+    "tangent": [
+      -0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_c47ee0596b00070517",
+      "point": [
+        0.0,
+        -0.03,
+        0.019999999999999997
+      ],
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "index": 131,
+    "face": 4,
+    "position": 1,
+    "angle_deg": 15.0,
+    "tangent": [
+      -0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_53087144dfacd341c3",
+      "point": [
+        0.0,
+        -0.03,
+        0.019999999999999997
+      ],
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        -0.9659258262890683,
+        0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 132,
+    "face": 4,
+    "position": 2,
+    "angle_deg": -15.0,
+    "tangent": [
+      0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_fade3eebc9f96ab00f",
+      "point": [
+        0.0,
+        -0.03,
+        0.04
+      ],
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        -0.9659258262890683,
+        -0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 133,
+    "face": 4,
+    "position": 2,
+    "angle_deg": 0.0,
+    "tangent": [
+      0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_143bb1b29b82ddc83a",
+      "point": [
+        0.0,
+        -0.03,
+        0.04
+      ],
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "index": 134,
+    "face": 4,
+    "position": 2,
+    "angle_deg": 15.0,
+    "tangent": [
+      0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_6d7ae5d13dfe873e15",
+      "point": [
+        0.0,
+        -0.03,
+        0.04
+      ],
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        -0.9659258262890683,
+        0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 135,
+    "face": 4,
+    "position": 2,
+    "angle_deg": -15.0,
+    "tangent": [
+      0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_3543bc14dd4821cae2",
+      "point": [
+        0.0,
+        -0.03,
+        0.04
+      ],
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        -0.9659258262890683,
+        -0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 136,
+    "face": 4,
+    "position": 2,
+    "angle_deg": 0.0,
+    "tangent": [
+      0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_443cc109d103aff79d",
+      "point": [
+        0.0,
+        -0.03,
+        0.04
+      ],
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "index": 137,
+    "face": 4,
+    "position": 2,
+    "angle_deg": 15.0,
+    "tangent": [
+      0.01,
+      0.0
+    ],
+    "pose": {
+      "key": "seq_b2f2104cc162106886",
+      "point": [
+        0.0,
+        -0.03,
+        0.04
+      ],
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        -0.9659258262890683,
+        0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 138,
+    "face": 4,
+    "position": 3,
+    "angle_deg": -15.0,
+    "tangent": [
+      0.0,
+      -0.01
+    ],
+    "pose": {
+      "key": "seq_5633085e4c7a6a84a1",
+      "point": [
+        0.01,
+        -0.03,
+        0.03
+      ],
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        -0.9659258262890683,
+        -0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 139,
+    "face": 4,
+    "position": 3,
+    "angle_deg": 0.0,
+    "tangent": [
+      0.0,
+      -0.01
+    ],
+    "pose": {
+      "key": "seq_2f2077ffe86fafe176",
+      "point": [
+        0.01,
+        -0.03,
+        0.03
+      ],
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "index": 140,
+    "face": 4,
+    "position": 3,
+    "angle_deg": 15.0,
+    "tangent": [
+      0.0,
+      -0.01
+    ],
+    "pose": {
+      "key": "seq_1a5d5807b1cb9bf38f",
+      "point": [
+        0.01,
+        -0.03,
+        0.03
+      ],
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        -0.9659258262890683,
+        0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 141,
+    "face": 4,
+    "position": 3,
+    "angle_deg": -15.0,
+    "tangent": [
+      0.0,
+      -0.01
+    ],
+    "pose": {
+      "key": "seq_56e68d546f9b822734",
+      "point": [
+        0.01,
+        -0.03,
+        0.03
+      ],
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        -0.9659258262890683,
+        -0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 142,
+    "face": 4,
+    "position": 3,
+    "angle_deg": 0.0,
+    "tangent": [
+      0.0,
+      -0.01
+    ],
+    "pose": {
+      "key": "seq_e431390fd7147d47a5",
+      "point": [
+        0.01,
+        -0.03,
+        0.03
+      ],
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "index": 143,
+    "face": 4,
+    "position": 3,
+    "angle_deg": 15.0,
+    "tangent": [
+      0.0,
+      -0.01
+    ],
+    "pose": {
+      "key": "seq_0a1a519608d3de3b91",
+      "point": [
+        0.01,
+        -0.03,
+        0.03
+      ],
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        -0.9659258262890683,
+        0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 144,
+    "face": 4,
+    "position": 4,
+    "angle_deg": -15.0,
+    "tangent": [
+      0.0,
+      0.01
+    ],
+    "pose": {
+      "key": "seq_32d491423f797921c7",
+      "point": [
+        -0.01,
+        -0.03,
+        0.03
+      ],
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        -0.9659258262890683,
+        -0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 145,
+    "face": 4,
+    "position": 4,
+    "angle_deg": 0.0,
+    "tangent": [
+      0.0,
+      0.01
+    ],
+    "pose": {
+      "key": "seq_96d9082f6c0809eaf4",
+      "point": [
+        -0.01,
+        -0.03,
+        0.03
+      ],
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "index": 146,
+    "face": 4,
+    "position": 4,
+    "angle_deg": 15.0,
+    "tangent": [
+      0.0,
+      0.01
+    ],
+    "pose": {
+      "key": "seq_56597091e517486192",
+      "point": [
+        -0.01,
+        -0.03,
+        0.03
+      ],
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.003,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        -0.9659258262890683,
+        0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 147,
+    "face": 4,
+    "position": 4,
+    "angle_deg": -15.0,
+    "tangent": [
+      0.0,
+      0.01
+    ],
+    "pose": {
+      "key": "seq_9da0bb17595db4e404",
+      "point": [
+        -0.01,
+        -0.03,
+        0.03
+      ],
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        -0.9659258262890683,
+        -0.25881904510252074
+      ]
+    }
+  },
+  {
+    "index": 148,
+    "face": 4,
+    "position": 4,
+    "angle_deg": 0.0,
+    "tangent": [
+      0.0,
+      0.01
+    ],
+    "pose": {
+      "key": "seq_d8fa462f6e05213572",
+      "point": [
+        -0.01,
+        -0.03,
+        0.03
+      ],
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        -1.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "index": 149,
+    "face": 4,
+    "position": 4,
+    "angle_deg": 15.0,
+    "tangent": [
+      0.0,
+      0.01
+    ],
+    "pose": {
+      "key": "seq_7d7db0d6a75f4db146",
+      "point": [
+        -0.01,
+        -0.03,
+        0.03
+      ],
+      "normal": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "bounds_low": [
+        -0.03,
+        -0.03,
+        0.0
+      ],
+      "bounds_high": [
+        0.03,
+        0.03,
+        0.06
+      ],
+      "peak_n": 0.7,
+      "ramp_s": 0.125,
+      "hold_s": 0.16666666666666666,
+      "unload_s": 0.125,
+      "lift_s": 0.125,
+      "travel_s": 0.16666666666666666,
+      "approach_s": 0.16666666666666666,
+      "wait_s": 0.3333333333333333,
+      "depth_m": 0.005,
+      "force_limit_n": 1.2,
+      "servo_stiffness_n_m": 600.0,
+      "servo_damping_n_s_m": 7.0,
+      "clearance_m": 0.0058,
+      "loading_direction": [
+        0.0,
+        -0.9659258262890683,
+        0.25881904510252074
+      ]
+    }
+  }
+]

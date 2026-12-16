@@ -1,0 +1,11 @@
+{
+  "calibration_present": 43,
+  "prior_fraction": 0.03738353161098321,
+  "cutoff": 1.7818906644238452,
+  "log_contrast_bounds": [
+    0.6222681916818786,
+    3.0608100602037354
+  ],
+  "correlation_m": 0.01,
+  "samples": 2048
+}
