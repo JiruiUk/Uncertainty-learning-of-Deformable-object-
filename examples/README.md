@@ -20,3 +20,9 @@ Source record `h_loop_v1/results/replay/052.npz`, member 1, object 423. Source S
 ```text
 9ab16f1860fcb0c2eacf67faacfd29f37322476e3fe20d92719af242af61e691
 ```
+
+## Check the camera readout
+
+[tracks_0423.npz](tracks_0423.npz) contains the 12 original Newton hold measurements in the same action order as `object_0423.npz`. Each press has two views of 720 markers, a visibility mask, four probe positions and force vectors, the physical hold times, contact geometry and settling diagnostics. The displacement is the mean over the four hold frames in pixels. The camera basis and sensor covariance come from `weights/gravity.npz`.
+
+Run `python -m newton_lab.reference` with NumPy and SciPy to re-extract the 16 channels and add the original sensor noise for every press. To generate new trajectories and compare them with these holds, follow the [Newton experiment guide](../docs/newton.md#3-compare-estimators-on-identical-contacts).
