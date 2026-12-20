@@ -1,0 +1,18 @@
+{
+  "archive_sha256": "a3b8315ec4bd95f36e85bc921c0f2e2cbe3a9ca4cab64ac1ebcef8ee2b1b4998",
+  "run_seal": "fb81afb02ed13c7f08d0ee27890004fe23b605a74b81e27d5cdde0101f7d2840",
+  "reference_max_abs": 1.0516032489249483e-12,
+  "native_reference_max_abs": 5.684341886080802e-14,
+  "primary_counts": 24,
+  "deep_known_minus_unknown": [
+    0.0330810546875,
+    0.0018717447916666667,
+    0.066650390625
+  ],
+  "free_order_unknown_known": [
+    0.125,
+    0.1875
+  ],
+  "shape_free_files": 72,
+  "decisions_per_specimen_repeat": 256
+}

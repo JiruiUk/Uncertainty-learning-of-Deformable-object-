@@ -1,0 +1,24 @@
+{
+  "files": {
+    "fields.npz": "600777f07bfd4df4ea4a5cd4ebce613ae6d5635b737d672ab1bbfb1eaf58b922",
+    "train_fields.npz": "b06d17deaeab8368ec6b0384779a05e30b42f8d22a69e55bba6624e202c601a5",
+    "spatial_nl_worker.py": "5979f2aa29cb17d14cfe872d8305893d75ba86120372d57713ec9093fbfd3a19",
+    "spatial_nl_reduce.py": "ccc7560ab30177a6aa551c755d39120f017a3ad32564097f70c1e2ed0d3179cc",
+    "SPATIAL_NL_PLAN.md": "900b3f2c543e13b909ac03de465485d39a5cd39f4376eb0cbf10d417153f5668"
+  },
+  "versions": {
+    "numpy": "2.5.5",
+    "warp-lang": "1.17.0",
+    "newton": "1.6.1",
+    "torch": "2.11.0+cu130"
+  },
+  "models": {
+    "engine.npz": "842ee352dd3c419209a5f43c134758c386a4986ccd6b14ef87c5a9e67e778f62",
+    "base.npz": "7f23416558a4e1799165ea81deca87c400cd3cc8771ebb01dc78df58974d240a",
+    "orig.py": "1211976e3c923cbe38eef725e9069d1754e0136919c6dabf5b77b3cdd46f13bf",
+    "prior.json": "2a251ec1c5aad19737cd7dd72af56e90c7fc2d5fc07f88f7a6c39e06c9a2ab89",
+    "blind_contact.py": "1fdf020359e86e8b651e5928800b0c1e41dcb1bf9c0a0f81b5bb1010f55901e1"
+  },
+  "design": "c1a4d2bd301876825a8d6c420ef518b5c59af7e8ca257c861bea1e3dfa4837df",
+  "reg": "900b3f2c543e13b909ac03de465485d39a5cd39f4376eb0cbf10d417153f5668"
+}
