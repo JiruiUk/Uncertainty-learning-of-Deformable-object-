@@ -1,0 +1,11 @@
+{
+  "sha": "8a251e8f98c53b71ff8e72c02a7726c90a7e33e512cc3a58e89e11b68a855147",
+  "choices": "ad5ec0dcc930d428518b91d2b96b1c0077ccc371e76c99736268bafc22171978",
+  "plan": "146e264ad4f57eb448985b19e37cef433b6bc5cf67d3eff24f1a01018d486d8a",
+  "data": "264519d7c2187983da0260ab75a287b9d92f04b76ddae4cf55efbb7ab5b80ead",
+  "folds": 8,
+  "seconds": 103.87459874153137,
+  "workers": 4,
+  "created": 1797736629.624894,
+  "numpy": "2.5.5"
+}

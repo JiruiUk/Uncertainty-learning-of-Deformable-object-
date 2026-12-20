@@ -1,0 +1,34 @@
+{
+  "sigma": [
+    0.02,
+    0.02,
+    0.02
+  ],
+  "plan": "21010b711cb24e27e01b435aeb84c0b73a8491bdfb2c94727f6d895d66a46827",
+  "model": "137fce1829bbcdaacfd55b1cce44f647dd9c6c68546dc8cf7cfb90edbd9903cd",
+  "actions": [
+    135,
+    47,
+    22,
+    10,
+    117,
+    16,
+    89,
+    111,
+    59,
+    137,
+    28,
+    81
+  ],
+  "data": "cee4e16a8975767311de93ad40264bc904113b526b50624ea8d494c4254e2649",
+  "evaluation": 512,
+  "development": 96,
+  "contacts": 7296,
+  "positive": 356,
+  "seal_inputs": [
+    "9e696caa7b89d038fcfe28d2dd9c62c7f2438df189e441faf2dcea2f4519e8b2",
+    "d01bd6adb94af0517a4b7fda528e9dbd34b194f791026b79353c9389063e4689",
+    "af83b35acc35552528b07d297e26927546f78f7d73d4696eef514c238edd0438",
+    "cd88505948f439d4301ef12b4225873b6b4ba9095cf7741a67a5928ec0fc2848"
+  ]
+}

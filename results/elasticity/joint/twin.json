@@ -1,0 +1,15 @@
+{
+  "backgrounds": 24,
+  "commands": 12,
+  "draws": 10000,
+  "seed": 14410111,
+  "sigma_xyz_N": [
+    0.02,
+    0.02,
+    0.02
+  ],
+  "sensor_sha": "93c0c426a543ca9939aca70049bf50724a580ffc8d0e1a54d184506013e8e22c",
+  "H_sha": "4af7892a5e4ad15edbac19f22d58fde5d774cd7d57c0f6be9c7859e2571be7c4",
+  "receipt_sha": "f3a7e2a7b7f54dc0e3f7866b4071bb46b39a85f2c91cd88ab002df143425119a",
+  "scope": "Equal priors, known means and background. Common visible pixels. Camera and world-axis force noise independent across contacts and channels. Signed H uses camera whitening and the true projected midpoint. Repeat separates two numerical realizations of identical material. Apparent repeat accuracy above chance is spurious. These scores exclude simulator repeat variability from the noise law."
+}

@@ -1,0 +1,77 @@
+{
+  "status": "exploratory_within_machine_only",
+  "registered_reproduction_pass": false,
+  "plan": "9356b5e56e180ce6f6eef809166be37c280e6ac6d583fbcef0436428ab12c25a",
+  "objects": 512,
+  "positive": 356,
+  "bootstrap": 10000,
+  "control": [
+    {
+      "step": 1,
+      "original": 0.44595138108512095,
+      "published": 0.44595138108512095,
+      "replay": 0.44572940792013915,
+      "delta": -0.00022197316498179243,
+      "field_drift_rms": 0.022567170738381114,
+      "max_object_drift": 0.23824552152595185,
+      "ap": 0.18123885728281464,
+      "ap_delta": -0.0006422937454991506,
+      "pass": true
+    },
+    {
+      "step": 3,
+      "original": 0.4287062056195399,
+      "published": 0.4287062056195399,
+      "replay": 0.4288501482448701,
+      "delta": 0.00014394262533018454,
+      "field_drift_rms": 0.0412900245648468,
+      "max_object_drift": 0.28418299725515817,
+      "ap": 0.2541123585813709,
+      "ap_delta": -0.0016414147358321252,
+      "pass": true
+    },
+    {
+      "step": 6,
+      "original": 0.42380977901195416,
+      "published": 0.42380977901195416,
+      "replay": 0.42401442124973326,
+      "delta": 0.00020464223777910684,
+      "field_drift_rms": 0.05755500562342587,
+      "max_object_drift": 0.3781464534391835,
+      "ap": 0.3147804046836182,
+      "ap_delta": -0.0015787818234864193,
+      "pass": true
+    },
+    {
+      "step": 12,
+      "original": 0.38078046228769696,
+      "published": 0.38078046228769696,
+      "replay": 0.38146628425093054,
+      "delta": 0.0006858219632335794,
+      "field_drift_rms": 0.06984922418056272,
+      "max_object_drift": 0.4252042380936113,
+      "ap": 0.408156932493288,
+      "ap_delta": -0.0029281830374926487,
+      "pass": false
+    }
+  ],
+  "rank_tests": 32,
+  "rank_rejected_holm": 3,
+  "rank_rejected_raw": 3,
+  "local_diagnostics": {
+    "accuracy_checks": {
+      "scale_superior": true,
+      "spatial_noninferior": true,
+      "spatial_beats_direct": true,
+      "mask_ap_noninferior": true
+    },
+    "accuracy_pass": true,
+    "calibration_checks": {
+      "s_cov": true,
+      "p_cov": false,
+      "coverage": false,
+      "spatial_preserved": true
+    },
+    "calibration_pass": false
+  }
+}
