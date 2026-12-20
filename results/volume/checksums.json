@@ -1,0 +1,16 @@
+{
+  "auxiliary.json": "c35c13bf4042db0658cc1903c3b1d361e1ad1735b54d09dfa57c3a9ed3023cd5",
+  "cells.csv": "d7fa91f2cfd5c4f3c61f9fc70267dac85dd109418a9833bfd2ee33a9d4fd99e2",
+  "degrees.csv": "a3837b4a4f3584540484ef86df265c0f998854ae787718495cae8b45fd0e80e3",
+  "paired.csv": "5428c2a37e837870eb1a20426695b7c50c8b7e11bba29d5c7e62d2ee9efc6f82",
+  "permutation.csv": "67a97601ad5c0bf37de05aac14e973facd2681f7e65fe49ca4bd24c60239690a",
+  "permutations.npz": "9abd064334ea0137570c9639d0cb0fd7f329fd83efb0d6b098508e35c24dd2bc",
+  "repeat_control.csv": "0efe16d46cb43d95e486dfa3cfa24163c74b241616aeee94200d2ca3db234306",
+  "scores.csv": "0f03e81198668cb08cb40a7e23b7a2ef68c5f7ef96bdfdb76f196cf009766104",
+  "sensor.json": "ed4cb14ad552f761e144f9d4a037cb8e554c7b6e47be52c2d4145da3067f821a",
+  "sensor.npz": "4f2e5089de03bd97f732ca0cb1981c905c196a96c2e89130ddf2fc42bd2ba2fc",
+  "summary.csv": "b773e4566b97799d2ad7f1f4e5603efd62c9deac25e55cf687d1f9ecd8a44259",
+  "verification.json": "43706ff0a8416589b162bed65ee7f8182ca45a7b35f1b8262c2ec81bb30ec942",
+  "volume.png": "17879c56e28d87cbbf497ce62f02d36a9ec1bec9b65b86ab2d543713dcd3e7bb",
+  "within_background_boot.csv": "06807be17097ea01fa0b9cc0ca0091909efc278ca0631415159d299e7d66f410"
+}

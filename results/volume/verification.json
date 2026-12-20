@@ -1,0 +1,16 @@
+{
+  "score_seal": "43839b0fca2c9b5e7925fb23cf897de602e1dcb641ce8d76ba67352cf0f0e0e5",
+  "max_abs_score_or_sd_error": 3.862687947275845e-12,
+  "n_cells": 16,
+  "n_backgrounds": 128,
+  "dense": 0.7615425141280732,
+  "frozen16": 0.7349737825171985,
+  "gain": [
+    0.02656873161087472,
+    0.01546736325806444,
+    0.04099038568373755
+  ],
+  "audit_sha": "42be43905a5b24f16760707fbdac20a2662f32005b42c446a1d8b0d2ee15e7fd",
+  "plot_script": "450991d25b77c2a5b1822a7e3a1f54d2b73d3177888487b770fbadb83a9e7770",
+  "figure": "17879c56e28d87cbbf497ce62f02d36a9ec1bec9b65b86ab2d543713dcd3e7bb"
+}

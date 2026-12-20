@@ -1,0 +1,32 @@
+{
+  "archive_sha256": "b9ffd7f2d7854cd344649cb2873d70688c808291a8afb6c354d3451b6a6f643d",
+  "total_contacts": 5184,
+  "backgrounds": 72,
+  "slots": 6,
+  "raw_sha_checks": 5184,
+  "global_log_E_max_gap": 1.1102230246251565e-16,
+  "backgrounds_per_gpu_model": {
+    "NVIDIA A100-SXM4-40GB": 65,
+    "NVIDIA A100-SXM4-80GB": 7
+  },
+  "workers": 8,
+  "first_group_start": "2026-12-20T03:58:07.258356+00:00",
+  "last_group_end": "2026-12-20T06:12:40.691222+00:00",
+  "acquisition_span_s": 8073.432866096497,
+  "worker_timer_s": 20536.130881532095,
+  "max_primal_dual_probability_error": 6.461498003318411e-14,
+  "primary_balanced_accuracy": [
+    0.9093774228748904,
+    0.8821367565218369,
+    0.9341066440755977
+  ],
+  "lower_above_chance": true,
+  "point_at_least_80": true,
+  "score_rows": 816,
+  "missing_ratio_intervals": 6,
+  "nominal_top_counts": [
+    24,
+    24,
+    24
+  ]
+}
