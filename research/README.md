@@ -2,6 +2,21 @@
 
 These research modules contain the experiment kernels for the 9–16 December 2026 models. The included [frozen parameters](../weights/) and [recorded press sequence](../examples/object_0423.npz) support replay on a CPU. Use the [Newton platform](../docs/newton.md) to generate new observations and run closed-loop experiments.
 
+## Recent experiments
+
+Install `requirements.txt` and run these commands from the repository root with assertions enabled. The checks below use the shipped data and require no Newton installation. Use [the Newton guide](../docs/newton.md) for fresh physical trials.
+
+| Command | What it recomputes |
+| --- | --- |
+| `python -m research.sensing` | Sensing forecasts, finite decision controls and policy comparisons |
+| `python -m research.elasticity` | Checks of force, scale and displacement results on the same 512 objects |
+| `python -m research.spatial` | Spatial response refits, forward estimates and reconstruction diagnostics |
+| `python -m research.geometry size --pixels` | Six-fold classification from all 5,184 paired size-study camera holds |
+| `python -m research.geometry volume` | Volume ordering, held-out predictions, bootstrap intervals and permutations |
+| `python -m research.geometry design` | Input fields for the ongoing matched volume and contrast experiment |
+
+Read the [study index](../results/README.md) for the full replay options, exclusions and interpretation. Run `python -m unittest discover -s research/checks -t .` for the research test suite.
+
 ## Run the two-chain filter
 
 For the separate controlled experiments, see the [matched recordings and analysis guide](../results/nlpair/README.md). Run `python -m research.nlpair --pixels` to reconstruct the camera measurements and check all published paired effects. This uses the same frozen model and never starts a new simulation.

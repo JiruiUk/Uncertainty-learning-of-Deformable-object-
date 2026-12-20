@@ -1,5 +1,18 @@
 # Evaluation data
 
+## 16–20 December 2026
+
+| Study | Reusable data |
+| --- | --- |
+| [Adaptive versus fixed sensing](../docs/sensing.md) | [Forecast rows, exact effects, schedule and paired vectors](sensing/) |
+| [Force and displacement](../docs/elasticity.md) | [Shared measurements](elasticity/joint/), [conditional posterior](elasticity/scale/), [local force](elasticity/force/) |
+| [Matched size and contrast](../docs/size.md) | [All 5,184 camera holds, reduced signals, fits and paired intervals](size/) |
+| [Spatial reconstruction](../docs/spatial.md) | [Training signals, model fits, test objects and background controls](spatial/) |
+| [Volume ordering](../docs/volume.md) | [Sensor inner products, per-object predictions and paired intervals](volume/) |
+| [Ongoing factorial experiment](../docs/factorial.md) | [Input fields and rest-mesh geometry](factorial/). No results yet. |
+
+The studies use different targets and cohorts. See [reproduction commands](../research/README.md#recent-experiments) for independent checks.
+
 ## Active sensing and buried targets
 
 | Study | Reusable data |

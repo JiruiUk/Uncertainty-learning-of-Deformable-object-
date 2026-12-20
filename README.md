@@ -6,6 +6,21 @@ Can a sequence of presses reveal a stiff region hidden inside a soft object? Thi
 
 [Run a fresh Newton experiment](docs/newton.md) · [All model versions](docs/versions.md) · [Research code](research/README.md) · [Weights and checksums](weights/README.md) · [Interactive report](report/index.html)
 
+## 20 December 2026 · Can we recover the shape and stiffness of a buried inclusion?
+
+The new spatial response model reduced full-field log stiffness RMSE from **0.3875 to 0.3628** after 12 presses on 96 positive test objects. Inside the inclusion, its nominal 90% intervals covered only **43.45%** of true values. The model failed the combined evaluation criteria. **`delta_h` remains the default** while those errors are investigated.
+
+| Question | Result and replication guide |
+| --- | --- |
+| Does adapting to each object help? | [Adaptive pressing gained 0.0255 AP over a trained fixed schedule](docs/sensing.md) on a separate 512-object test. |
+| What does force add? | [Force reduced whole-object stiffness error](docs/elasticity.md). The joint posterior failed two checks and remains exploratory. |
+| Can a compact hard inclusion be distinguished from a wider, softer one? | [The controlled comparison](docs/size.md) reached 90.94% accuracy with 16 coefficients and 96.57% with dense displacements. Includes 5,184 camera holds. |
+| Can the estimator reconstruct an unseen field? | [Spatial models and the known-background intervention](docs/spatial.md) compare forward fits, posterior errors and coverage. |
+| How much volume information is lost in compression? | [At 20 mm top clearance](docs/volume.md), dense displacement improved size ordering by 2.66 percentage points with stiffness contrast held equal. |
+| Can size and stiffness be separated on the same background? | [Ongoing matched experiment](docs/factorial.md) with 32 backgrounds and two independent repeats. Design and code only. |
+
+See the [data index](results/README.md) and [CPU reproduction commands](research/README.md#recent-experiments). The offline presentation is an earlier snapshot. The linked study pages contain the latest results.
+
 ## 16 December 2026 · How much information survives at depth?
 
 We held the estimator and planner fixed and collected **4,896 Newton contacts** on 24 matched backgrounds. Moving a sixfold-stiffer inclusion from the surface to 10 mm below it reduced the measured gain along the model's predicted direction from **1.246 to 0.574**. Repeating the buried condition confirmed the drop. Repeated presses also varied enough to make the evidence for strong material nonlinearity inconclusive.
